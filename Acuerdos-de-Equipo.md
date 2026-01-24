@@ -1,4 +1,3 @@
-# Acta de Constitución del Equipo de Proyecto
 
 ## Integrantes del equipo
 - **Diego Acosta**
