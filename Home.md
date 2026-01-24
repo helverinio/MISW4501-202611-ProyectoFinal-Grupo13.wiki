@@ -10,6 +10,6 @@ Integrantes:
 | Diego Acosta | [d.acostao@uniandes.edu.co](mailto:d.acostao@uniandes.edu.co) |
 | Orlando Arnedo | [o.arnedoc@uniandes.edu.co](mailto:o.arnedoc@uniandes.edu.co) |
 
-[Acuerdos de Equipo](acta-equipo)
+[Acuerdos de Equipo](Acta-de-Constitución-del-Equipo-de-Proyecto)
 ## Entregas
 - Entrega 1: [Entrega1](Entrega-1)
