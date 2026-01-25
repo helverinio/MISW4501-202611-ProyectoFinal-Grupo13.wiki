@@ -11,7 +11,8 @@
 
 [Tablero del proyecto](https://github.com/users/helverinio/projects/2)
 
-Video de evidencias
+**Video de evidencias**
+[Video Semana 1](https://voicethread.com/myvoice/thread/32747908/185478331)
 
 
 
