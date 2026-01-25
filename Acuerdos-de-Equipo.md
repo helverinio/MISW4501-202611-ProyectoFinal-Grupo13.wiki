@@ -4,6 +4,7 @@
 - **Felipe Suárez**
 - **Orlando Arnedo**
 - **Santiago Gómez**
+- **Helvert Wiesner**
 
 ## Objetivo del acuerdo
 El presente acuerdo tiene como objetivo establecer los compromisos, responsabilidades y lineamientos de trabajo de los integrantes del equipo, con el fin de asegurar el cumplimiento oportuno y de calidad de las tareas y metas definidas para el proyecto.  
