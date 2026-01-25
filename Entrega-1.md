@@ -4,7 +4,8 @@
 
 **Acta de constitución del proyecto**
 
-[Acta de constitución del proyecto](Acta-de-constitucion-del-proyecto)
+[Acta de constitución del proyecto](https://github.com/user-attachments/files/24841125/Formato.acta.de.constitucion_Grupo13.pdf)
+
 
 **Tablero del proyecto**
 
