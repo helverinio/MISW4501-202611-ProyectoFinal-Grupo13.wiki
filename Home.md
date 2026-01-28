@@ -13,3 +13,4 @@ Integrantes:
 [Acuerdos de Equipo](Acuerdos-de-Equipo)
 ## Entregas
 - Entrega 1: [Entrega1](Entrega-1)
+- Entrega 2: [Entrega2](Entrega-2)
