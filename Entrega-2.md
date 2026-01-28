@@ -1,21 +1,23 @@
-#Entrega 2
+**Alcance**
 
+[Alcance](alcance)
+
+**Objetivos, restricciones y requisitos de calidad**
+
+[Objetivos, restricciones y requisitos de calidad](objetivos_resitricciones)
+
+**Estrategia de pruebas**
+
+[Estrategia de pruebas](estrategia_pruebas)
 
 **Visión de Arquitectura**
 
 [visión de arquitectura](vision_arquitectura)
 
-###Problema de negocio a resolver
+**Board del proyecto**
 
-Alto abandono del carrito por mala experiencia de usuario
-Descripción
+[Board Github](https://github.com/users/helverinio/projects/2)
+[Board Jira](https://team13-final-project.atlassian.net/jira/software/projects/TFP/list?jql=project%20%3D%20TFP)
 
-TravelHub presenta un 25–30% de abandono del carrito, principalmente causado por:
+**Showcase**
 
-Tiempos elevados de búsqueda (3–5 segundos).
-
-Lenta carga del historial y detalle de reservas.
-
-Experiencia inconsistente entre web y móvil.
-
-Esto genera una pérdida estimada de USD 300,000 anuales.
