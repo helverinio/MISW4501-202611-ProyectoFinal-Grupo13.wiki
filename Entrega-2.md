@@ -1,7 +1,7 @@
 #Entrega 2
 
 
-#Visión de Arquitectura
+**Visión de Arquitectura
 
 ###Problema de negocio a resolver
 
