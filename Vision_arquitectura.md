@@ -1,4 +1,4 @@
-**Visión de arquitectura**
+# **Visión de arquitectura**
 
 **Problema de negocio a resolver**
 
@@ -14,9 +14,33 @@
 
 **Riesgos**
 
+1. Complejidad arquitectónica: La adopción de servicios desacoplados puede aumentar la complejidad si no se definen contratos claros.
+
+2. Riesgo de desempeño: Una mala gestión de caché o concurrencia puede afectar los tiempos de respuesta esperados.
+
+3. Riesgo de adopción: Cambios en la experiencia pueden requerir adaptación por parte de los usuarios.
+
 **Restricciones de negocio y tecnología**
 
+1. Tiempo total de ejecución: 16 semanas.
+
+2. Equipo reducido (máximo 4 personas).
+
+3. Presupuesto limitado.
+
+4. El sistema actual debe continuar operativo durante el desarrollo.
+
+5. Arquitectura cloud-agnostic y orientada a servicios.
+
+6. Cumplimiento básico de estándares de seguridad y buenas prácticas.
+
 **Esfuerzo estimado para construir la aplicación**
+
+Arquitectura: 5 personas durante 8 semanas.
+
+Desarrollo: 5 personas durante 8 semanas.
+
+Esfuerzo total estimado: 5 personas orientadas a la construcción de un MVP funcional.
 
 **Modelo de contexto**
 
