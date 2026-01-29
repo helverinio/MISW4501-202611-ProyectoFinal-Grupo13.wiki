@@ -1,8 +1,16 @@
 # **Visión de arquitectura**
 
-**Problema de negocio a resolver**
+## **Problema de negocio a resolver**
 
-**Objetivos de los stakeholders**
+La plataforma actual de TravelHub presenta dos problemas críticos que impactan directamente los ingresos y la satisfacción del usuario:
+
+1. Alto abandono del carrito (25–30%), causado por tiempos de respuesta elevados y una experiencia inconsistente entre los canales web y móvil.
+
+2. Gestión ineficiente de reservas y comunicación con el usuario, que genera altos volúmenes de tickets operativos y baja autonomía para los viajeros.
+
+Estos problemas afectan la conversión, incrementan los costos operativos y reducen la competitividad frente a otras plataformas del mercado.
+
+## **Objetivos de los stakeholders**
 
 1. Alta Dirección: Reducir el abandono del carrito al 8–10% y mejorar la conversión.
 
@@ -12,7 +20,7 @@
 
 4. Equipo de Tecnología: Implementar una arquitectura escalable y mantenible dentro de las restricciones del proyecto.
 
-**Riesgos**
+## **Riesgos**
 
 1. Complejidad arquitectónica: La adopción de servicios desacoplados puede aumentar la complejidad si no se definen contratos claros.
 
@@ -20,7 +28,7 @@
 
 3. Riesgo de adopción: Cambios en la experiencia pueden requerir adaptación por parte de los usuarios.
 
-**Restricciones de negocio y tecnología**
+## **Restricciones de negocio y tecnología**
 
 1. Tiempo total de ejecución: 16 semanas.
 
@@ -34,7 +42,7 @@
 
 6. Cumplimiento básico de estándares de seguridad y buenas prácticas.
 
-**Esfuerzo estimado para construir la aplicación**
+## **Esfuerzo estimado para construir la aplicación**
 
 Arquitectura: 5 personas durante 8 semanas.
 
@@ -42,10 +50,10 @@ Desarrollo: 5 personas durante 8 semanas.
 
 Esfuerzo total estimado: 5 personas orientadas a la construcción de un MVP funcional.
 
-**Modelo de contexto**
+## **Modelo de contexto**
 
-**Modelo de dominio**
+## **Modelo de dominio**
 
-**Modelo de componentes**
+## **Modelo de componentes**
 
-**Modelo de despliegue**
+## **Modelo de despliegue**
