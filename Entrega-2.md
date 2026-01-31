@@ -1,6 +1,6 @@
 **Alcance**
 
-[Alcance](alcance)
+[Documento de alcance](alcance)
 
 **Objetivos, restricciones y requisitos de calidad**
 
