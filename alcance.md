@@ -144,4 +144,7 @@
 # EDT (Estructura de División del trabajo) formato árbol
 <img alt="edt_arbol" src="https://github.com/user-attachments/assets/c7a43b89-bea4-4c88-977b-3336cfd9376d" />
 
+---
+
+[Descargar](https://1drv.ms/b/c/0b08878d6f9562c5/IQA02H_f55UtTJlKighvgdk3AegD4sQGrDUmqIFdrRL3K2s?e=VWjMU8)
 
