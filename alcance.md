@@ -136,9 +136,8 @@
   - **9.3.1** Gestión del tablero  
   - **9.3.2** Video de entrega semanal y publicación  
 
-> 📌 **Nota:**  
-> Este EDT se presenta en formato tabular para facilitar la trazabilidad.  
-> La versión en formato árbol se incluye como apoyo visual.
+> 📌 **Nota:**   
+> La versión en formato árbol se incluye hasta el 3 nivel como apoyo visual.
 
 
 # EDT (Estructura de División del trabajo) formato árbol
