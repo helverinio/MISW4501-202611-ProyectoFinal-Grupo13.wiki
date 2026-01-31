@@ -32,7 +32,7 @@ Estos problemas afectan la conversión, incrementan los costos operativos y redu
 
 1. Tiempo total de ejecución: 16 semanas.
 
-2. Equipo reducido (máximo 4 personas).
+2. Equipo reducido (máximo 5 personas).
 
 3. Presupuesto limitado.
 
@@ -48,7 +48,7 @@ Arquitectura: 5 personas durante 8 semanas.
 
 Desarrollo: 5 personas durante 8 semanas.
 
-Esfuerzo total estimado: 5 personas orientadas a la construcción de un MVP funcional.
+Esfuerzo total estimado: 5 personas orientadas a la construcción de un MVP funcional, con una disponibilidad de 12 horas semanales/hombre, dando como resultado 960 horas en la ejecución del proyecto.
 
 ## **Modelo de contexto**
 
