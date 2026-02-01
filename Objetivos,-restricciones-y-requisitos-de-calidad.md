@@ -15,18 +15,11 @@
 ***
 ## Restricciones de tecnología
 
-**2. Arquitectura distribuida orientada a servicios:**
+**1. Arquitectura distribuida orientada a servicios:**
 > La solución debe adoptar una arquitectura **moderna, distribuida y resiliente**, con servicios desacoplados y contratos claros (APIs), para escalar por módulos y reducir acoplamiento.
 
-**3. Pagos desacoplados y comunicación asíncrona:**
+**2. Pagos desacoplados y comunicación asíncrona:**
 > El servicio de pagos debe ser un componente **independiente**, con procesamiento **asíncrono** (eventos, reintentos) para que fallas en pagos no degraden búsqueda ni reservas.
-
-
-**4. Integración (PMS) en tiempo casi real:**
-> La sincronización de inventario debe soportar integraciones por **webhooks/eventos**, con actualizaciones frecuentes (objetivo en minutos, no batch por horas).
-
-**5. Seguridad por diseño en pagos y datos sensibles:**
-> El sistema **no debe almacenar datos crudos de tarjeta**; debe usar **tokenización** con el proveedor de pagos y cifrado en tránsito (TLS 1.2+), además de auditoría de operaciones sensibles.
 
 ***
 ## Requisitos de calidad
@@ -39,14 +32,6 @@
   * Disponibilidad objetivo: **≥ 99.95% mensual**  
   * Recuperación ante desastre: **RTO ≤ 15 min** y **RPO ≤ 5 min**  
   * Despliegues sin interrupciones (**zero-downtime**) con estrategias tipo **blue-green** o **canary**
-* **Seguridad y cumplimiento:**
-  * Cumplimiento **PCI-DSS** (tokenización + auditoría)  
-  * Cifrado en tránsito **TLS 1.2+** y cifrado de datos sensibles en reposo  
-  * Control de acceso basado en roles (**RBAC**) y autenticación fuerte para usuarios administrativos (**MFA**)
-* **Mantenibilidad (facilidad de modificación):**
-  * Agregar un nuevo proveedor de pago: **≤ 40 horas-hombre**  
-  * Cambiar una política de cancelación: **≤ 8 horas-hombre** (impactando un servicio, no múltiples módulos)  
-  * Pruebas automatizadas para servicios críticos: **≥ 80%** de cobertura y documentación de APIs (OpenAPI/Swagger) actualizada
 
 ***
 ## Backlog de arquitectura
