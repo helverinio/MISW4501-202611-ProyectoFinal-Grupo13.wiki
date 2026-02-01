@@ -12,7 +12,7 @@
 
 **Visión de Arquitectura**
 
-[visión de arquitectura](vision_arquitectura)
+[visión de arquitectura](vision de arquitectura)
 
 **Board del proyecto**
 
