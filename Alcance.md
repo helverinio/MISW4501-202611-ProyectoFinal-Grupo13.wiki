@@ -145,5 +145,4 @@
 
 ---
 
-[Descargar Documento en PDF](https://1drv.ms/b/c/0b08878d6f9562c5/IQA02H_f55UtTJlKighvgdk3AegD4sQGrDUmqIFdrRL3K2s?e=VWjMU8)
-
+[Descargar Documento en PDF](https://github.com/user-attachments/files/24988141/Documento_EDT_Alcance.pdf)
