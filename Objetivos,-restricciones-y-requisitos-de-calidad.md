@@ -36,4 +36,4 @@
 ***
 ## Backlog de arquitectura
 
-**Plataforma escogida:**
+**Plataforma escogida:** [Jira](https://team13-final-project.atlassian.net/jira/software/projects/TFP/list?jql=project%20%3D%20TFP%20ORDER%20BY%20created%20DESC&selectedIssue=TFP-36)
