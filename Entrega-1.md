@@ -4,7 +4,9 @@
 
 **Acta de constitución del proyecto**
 
-[Acta de constitución del proyecto](https://uniandes-my.sharepoint.com/:b:/r/personal/f_suarezb_uniandes_edu_co/Documents/Proyecto%20Final%20-%20Grupo%2013/Formato%20acta%20de%20constituci%C3%B3n.pdf?csf=1&web=1&e=1aKTf2)
+Se realiza la correción del acta de constitución a la versión 2(semana 2)
+
+[Acta de constitución del proyecto](https://github.com/user-attachments/files/24988134/Formato.acta.de.constitucion.pdf)
 
 
 **Tablero del proyecto**
