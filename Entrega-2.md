@@ -4,7 +4,7 @@
 
 **Objetivos, restricciones y requisitos de calidad**
 
-[Objetivos, restricciones y requisitos de calidad](objetivos_resitricciones)
+[Objetivos, restricciones y requisitos de calidad](Objetivos,-restricciones-y-requisitos-de-calidad)
 
 **Estrategia de pruebas**
 
