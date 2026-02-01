@@ -8,7 +8,7 @@
 
 **Estrategia de pruebas**
 
-[Estrategia de pruebas](estrategia_pruebas)
+[Estrategia de pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/f_suarezb_uniandes_edu_co/IQCgBq6V8H98ToxXPNsYMLqIAULb85csIZxXn98VjGwH5YE?e=JS5OUa)
 
 **Visión de Arquitectura**
 
