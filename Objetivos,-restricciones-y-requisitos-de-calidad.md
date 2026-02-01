@@ -11,7 +11,6 @@
 * **Equipo reducido:** El desarrollo debe ser ejecutable por un equipo pequeño (5 personas), por lo que el alcance se limita a un **MVP** demostrable.
 * **Presupuesto limitado:** Se prioriza el uso de **tecnologías open-source** y se debe demostrar viabilidad técnica antes de inversiones mayores.
 * **Continuidad operativa:** El sistema actual debe **seguir operando durante toda la transformación**, por lo que la estrategia debe ser gradual y sin interrupciones.
-* **Alcance acotado a PoC:** No incluye despliegue completo en producción, migración de datos históricos ni integración real con todos los PMS (pueden usarse mocks/datos simulados).
 
 ***
 ## Restricciones de tecnología
