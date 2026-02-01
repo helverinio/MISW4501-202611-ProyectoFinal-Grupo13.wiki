@@ -52,8 +52,20 @@ Esfuerzo total estimado: 5 personas orientadas a la construcción de un MVP func
 
 ## **Modelo de contexto**
 
+[Link Modelo](https://lucid.app/lucidchart/f2e2042a-68d4-437c-8258-9e607ca598cb/edit?beaconFlowId=20084AFD15ADE25B&invitationId=inv_fcd0e669-ac78-4386-b576-b1af3718cbfd&page=C1~rBiuJ_CEB#)
+<img width="4000" height="600" alt="image" src="https://github.com/user-attachments/assets/e59024c6-65b7-48a3-98e4-b65094f64d60" />
+
 ## **Modelo de dominio**
+
+[Link Modelo](https://lucid.app/lucidchart/f2e2042a-68d4-437c-8258-9e607ca598cb/edit?beaconFlowId=20084AFD15ADE25B&invitationId=inv_fcd0e669-ac78-4386-b576-b1af3718cbfd&page=0_0#)
+<img width="4000" height="600" alt="image" src="https://github.com/user-attachments/assets/aa0757f9-d0bc-41c0-9dae-644ed2febd13" />
 
 ## **Modelo de componentes**
 
+[Link Modelo](https://lucid.app/lucidchart/f2e2042a-68d4-437c-8258-9e607ca598cb/edit?beaconFlowId=20084AFD15ADE25B&invitationId=inv_fcd0e669-ac78-4386-b576-b1af3718cbfd&page=vNasurem9IUx#)
+<img width="4000" height="600" alt="image" src="https://github.com/user-attachments/assets/95541495-6c35-4666-a30c-4cb75536f978" />
+
 ## **Modelo de despliegue**
+
+[Link Modelo](https://lucid.app/lucidchart/f2e2042a-68d4-437c-8258-9e607ca598cb/edit?beaconFlowId=20084AFD15ADE25B&invitationId=inv_fcd0e669-ac78-4386-b576-b1af3718cbfd&page=0~ssqfcxV.yK#)
+<img width="4000" height="600" alt="image" src="https://github.com/user-attachments/assets/200ab340-3c59-4674-8781-20a188d8d983" />
