@@ -15,14 +15,12 @@
 ***
 ## Restricciones de tecnología
 
-**1. Cloud-agnostic (portabilidad):**
-> La solución debe diseñarse y desplegarse de forma **cloud-agnostic**, evitando servicios propietarios que generen *vendor lock-in*.
-
 **2. Arquitectura distribuida orientada a servicios:**
 > La solución debe adoptar una arquitectura **moderna, distribuida y resiliente**, con servicios desacoplados y contratos claros (APIs), para escalar por módulos y reducir acoplamiento.
 
 **3. Pagos desacoplados y comunicación asíncrona:**
 > El servicio de pagos debe ser un componente **independiente**, con procesamiento **asíncrono** (eventos, reintentos) para que fallas en pagos no degraden búsqueda ni reservas.
+
 
 **4. Integración (PMS) en tiempo casi real:**
 > La sincronización de inventario debe soportar integraciones por **webhooks/eventos**, con actualizaciones frecuentes (objetivo en minutos, no batch por horas).
