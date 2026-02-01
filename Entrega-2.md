@@ -8,7 +8,7 @@
 
 **Estrategia de pruebas**
 
-[Estrategia de pruebas](https://github.com/user-attachments/files/24988139/Estrategia.de.Pruebas.pdf)
+[Estrategia de pruebas](https://github.com/user-attachments/files/24997351/Estrategia.de.Pruebas.pdf)
 
 **Visión de Arquitectura**
 
