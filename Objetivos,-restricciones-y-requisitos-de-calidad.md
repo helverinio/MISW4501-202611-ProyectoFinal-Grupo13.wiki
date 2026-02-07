@@ -32,7 +32,13 @@
   * Disponibilidad objetivo: **≥ 99.95% mensual**  
   * Recuperación ante desastre: **RTO ≤ 15 min** y **RPO ≤ 5 min**  
   * Despliegues sin interrupciones (**zero-downtime**) con estrategias tipo **blue-green** o **canary**
-
+* **Cumplimiento PCI-DSS (tokenización + auditoría)**
+  * Cifrado en tránsito TLS 1.2+ y cifrado de datos sensibles en reposo
+  * Control de acceso basado en roles (RBAC) y autenticación fuerte para usuarios administrativos (MFA)
+* **Mantenibilidad (facilidad de modificación)**
+  * Agregar un nuevo proveedor de pago: ≤ 40 horas-hombre
+  * Cambiar una política de cancelación: ≤ 8 horas-hombre (impactando un servicio, no múltiples módulos)
+  * Pruebas automatizadas para servicios críticos: ≥ 80% de cobertura y documentación de APIs (OpenAPI/Swagger) actualizada
 ***
 ## Backlog de arquitectura
 
