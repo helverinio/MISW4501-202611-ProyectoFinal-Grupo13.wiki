@@ -129,12 +129,43 @@
 - **8.4** Documento de lecciones aprendidas  
 - **8.5** Plan de trabajo cerrado  
 
-## 9. Gerencia del Proyecto
-- **9.1** Planeación (Reunión, Entendimiento)  
-- **9.2** Seguimiento (Reuniones de seguimiento)  
-- **9.3** Reporte  
-  - **9.3.1** Gestión del tablero  
-  - **9.3.2** Video de entrega semanal y publicación  
+## 9. Sprint 1 (Semanas 1,2 Proyecto II)
+- **9.1** Planeación del Sprint 
+- **9.2** Desarrollo del Sprint
+- **9.3** Implementación de HU S1
+- **9.4** Refinamiento de HU S2
+- **9.5** Desarrollo de Pruebas S1
+- **Revisión**
+- **Retrospectiva**
+
+## 10. Sprint 2 (Semanas 3,4 Proyecto II)
+- **10.1** Planeación del Sprint 
+- **10.2** Desarrollo del Sprint
+- **10.3** Implementación de HU S1
+- **10.4** Refinamiento de HU S2
+- **10.5** Desarrollo de Pruebas S1
+- **Revisión**
+- **Retrospectiva**
+
+## 11. Sprint 3 (Semanas 5,6,7 Proyecto II)
+- **11.1** Planeación del Sprint 
+- **11.2** Desarrollo del Sprint
+- **11.3** Implementación de HU S1
+- **11.4** Refinamiento de HU S2
+- **11.5** Desarrollo de Pruebas S1
+- **Revisión**
+- **Retrospectiva**
+
+## 12. Cierre (Semanas 8 Proyecto II)
+- **12.1** Presentación final
+- **12.2** Cierre
+
+## 13. Gerencia del Proyecto
+- **13.1** Planeación (Reunión, Entendimiento)  
+- **13.2** Seguimiento (Reuniones de seguimiento)  
+- **13.3** Reporte  
+  - **13.3.1** Gestión del tablero  
+  - **13.3.2** Video de entrega semanal y publicación  
 
 > 📌 **Nota:**   
 > La versión en formato árbol se incluye hasta el 3 nivel como apoyo visual.
