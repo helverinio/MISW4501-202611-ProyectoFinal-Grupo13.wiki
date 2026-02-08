@@ -167,12 +167,10 @@
   - **13.3.2** Video de entrega semanal y publicación  
 
 > 📌 **Nota:**   
-> La versión en formato árbol se incluye hasta el 3 nivel como apoyo visual.
+> La versión en formato árbol se incluye hasta el 2 nivel como apoyo visual.
 
 
 # EDT (Estructura de División del trabajo) formato árbol
-<img alt="edt_arbol" src="https://github.com/user-attachments/assets/c7a43b89-bea4-4c88-977b-3336cfd9376d" />
+<img alt="edt_arbol" src="https://github.com/user-attachments/assets/2866d6da-10c2-469c-b7c4-1f3c8ca34176" />
 
 ---
-
-[Descargar Documento en PDF](https://github.com/user-attachments/files/24988141/Documento_EDT_Alcance.pdf)
