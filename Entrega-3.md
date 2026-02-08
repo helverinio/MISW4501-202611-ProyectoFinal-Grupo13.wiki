@@ -13,7 +13,7 @@ Estas estimaciones sirven como línea base para calcular la velocidad del equipo
 
 [CalculoVelocidadEquipo.xlsx](https://github.com/user-attachments/files/25170602/CalculoVelocidadEquipo.xlsx)
 
-A partir del documento se define que la capacidad del equipo, dado el tiempo disponible para el proyecto es de **16 PHU**
+A partir del documento se define que la capacidad del equipo, dado el tiempo disponible para el proyecto es de **16 PHU** por semana
 
 # 3 Documento de estrategia de pruebas
 [Estrategia de Pruebas.pdf](https://github.com/user-attachments/files/25170613/Estrategia.de.Pruebas.pdf)
