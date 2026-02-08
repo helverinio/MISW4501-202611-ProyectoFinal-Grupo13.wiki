@@ -141,18 +141,17 @@
 ## 10. Sprint 2 (Semanas 3,4 Proyecto II)
 - **10.1** Planeación del Sprint 
 - **10.2** Desarrollo del Sprint
-- **10.3** Implementación de HU S1
-- **10.4** Refinamiento de HU S2
-- **10.5** Desarrollo de Pruebas S1
+- **10.3** Implementación de HU S2
+- **10.4** Refinamiento de HU S3
+- **10.5** Desarrollo de Pruebas S2
 - **Revisión**
 - **Retrospectiva**
 
 ## 11. Sprint 3 (Semanas 5,6,7 Proyecto II)
 - **11.1** Planeación del Sprint 
 - **11.2** Desarrollo del Sprint
-- **11.3** Implementación de HU S1
-- **11.4** Refinamiento de HU S2
-- **11.5** Desarrollo de Pruebas S1
+- **11.3** Implementación de HU S3
+- **11.5** Desarrollo de Pruebas S3
 - **Revisión**
 - **Retrospectiva**
 
