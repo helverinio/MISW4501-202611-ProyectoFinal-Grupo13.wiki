@@ -24,3 +24,6 @@ A partir del documento se define que la capacidad del equipo, dado el tiempo dis
 * Framework para el componente web: **Angular**
 * Framework para el componente móvil: **React Native**
 * Se define el ambiente cloud para backend: **AWS**
+
+# 5 Plan de trabajo y tablero 
+[Tablero](https://github.com/users/helverinio/projects/2)
