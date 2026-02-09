@@ -1,4 +1,5 @@
 # 1 Hoja de Trabajo
+[escenarios de calidad.pdf](https://github.com/user-attachments/files/25171346/escenarios.de.calidad.pdf)
 
 # 2 Documento con historias de usuario
 
