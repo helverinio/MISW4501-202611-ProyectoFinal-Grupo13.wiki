@@ -20,7 +20,7 @@ A partir del documento se define que la capacidad del equipo, dado el tiempo dis
 [Estrategia de Pruebas.pdf](https://github.com/user-attachments/files/25170613/Estrategia.de.Pruebas.pdf)
 
 # 4 Definición de frameworks y ambiente
-* Framework para pruebas: **Unitest, playwright, appium, jest**
+* Framework para pruebas: **Unitest (Backend Python), Cypress (Frontend), appium, jest (App Movil)**
 * Framework para el componente web: **Angular**
 * Framework para el componente móvil: **React Native**
 * Se define el ambiente cloud para backend: **AWS**
