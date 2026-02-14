@@ -5,10 +5,14 @@
 [Modelo de dominio](https://lucid.app/lucidchart/f2e2042a-68d4-437c-8258-9e607ca598cb/edit?beaconFlowId=20084AFD15ADE25B&invitationId=inv_fcd0e669-ac78-4386-b576-b1af3718cbfd&page=0_0#)
 
 **Diagrama de Secuencia**
+
 Flujo de pago asíncrono usando colas AWS MQ.
-<img width="1349" height="835" alt="image" src="https://github.com/user-attachments/assets/45f8f5d4-ae91-4682-8ca4-d16377682bb7" />
+
+<img width="1349" height="635" alt="image" src="https://github.com/user-attachments/assets/45f8f5d4-ae91-4682-8ca4-d16377682bb7" />
 
 
 **Diagrama de Estado**
+
 Estados de reserva con hold de 15 min.
-<img width="1188" height="839" alt="image" src="https://github.com/user-attachments/assets/3905c571-9dea-4efe-ab81-01ae918a4302" />
+
+<img width="1188" height="739" alt="image" src="https://github.com/user-attachments/assets/3905c571-9dea-4efe-ab81-01ae918a4302" />
