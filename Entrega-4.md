@@ -29,7 +29,7 @@ Estados de reserva con hold de 15 min.
 
 ## Diseño detallado de arquitectura
 
-[Documento - Diseño detallado de Arquitectura](https://github.com/user-attachments/files/25319897/Diseno_Detallado_Arquitectura.pptx)
+[Documento - Diseño detallado de Arquitectura](https://github.com/user-attachments/files/25320513/Diseno_Detallado_Arquitectura.pptx)
 
 ## Diseño del experimento de arquitectura
 [Diseño de experimento](https://github.com/user-attachments/files/25320185/Diseno.de.experimento.pptx)
