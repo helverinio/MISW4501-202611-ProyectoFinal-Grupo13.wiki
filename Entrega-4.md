@@ -29,3 +29,4 @@ Estados de reserva con hold de 15 min.
 
 ## Diseño detallado de arquitectura
 
+[Documento - Diseño detallado de Arquitectura](https://uniandes-my.sharepoint.com/:p:/r/personal/f_suarezb_uniandes_edu_co/Documents/Proyecto%20Final%20-%20Grupo%2013/[Diseno_Detallado_Arquitectura.pptx](https://uniandes-my.sharepoint.com/:p:/r/personal/f_suarezb_uniandes_edu_co/Documents/Proyecto%20Final%20-%20Grupo%2013/Diseno_Detallado_Arquitectura.pptx?d=wf00c61b3eaf0496eb17abb2df4a653d3&csf=1&web=1&e=Zsxwoz)?d=wf00c61b3eaf0496eb17abb2df4a653d3&csf=1&web=1&e=Zsxwozhttps://uniandes-my.sharepoint.com/:p:/r/personal/f_suarezb_uniandes_edu_co/Documents/Proyecto%20Final%20-%20Grupo%2013/[Diseno_Detallado_Arquitectura.pptx](https://uniandes-my.sharepoint.com/:p:/r/personal/f_suarezb_uniandes_edu_co/Documents/Proyecto%20Final%20-%20Grupo%2013/Diseno_Detallado_Arquitectura.pptx?d=wf00c61b3eaf0496eb17abb2df4a653d3&csf=1&web=1&e=Zsxwoz)?d=wf00c61b3eaf0496eb17abb2df4a653d3&csf=1&web=1&e=Zsxwoz)
