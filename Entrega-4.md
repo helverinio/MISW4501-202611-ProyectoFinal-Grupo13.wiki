@@ -1,5 +1,7 @@
 # 1. Modelos de arquitectura, patrones detallados y experimento
 
+## Modelos de arquitectura
+
 **Modelo de dominio**
 
 [Modelo de dominio](https://lucid.app/lucidchart/f2e2042a-68d4-437c-8258-9e607ca598cb/edit?beaconFlowId=20084AFD15ADE25B&invitationId=inv_fcd0e669-ac78-4386-b576-b1af3718cbfd&page=0_0#)
@@ -24,3 +26,6 @@ Flujo de pago asíncrono usando colas AWS MQ.
 Estados de reserva con hold de 15 min.
 
 <img width="1188" height="739" alt="image" src="https://github.com/user-attachments/assets/3905c571-9dea-4efe-ab81-01ae918a4302" />
+
+## Diseño detallado de arquitectura
+
