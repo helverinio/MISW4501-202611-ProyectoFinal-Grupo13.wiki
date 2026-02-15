@@ -34,4 +34,12 @@ Estados de reserva con hold de 15 min.
 ## Diseño del experimento de arquitectura
 [Diseño de experimento](https://github.com/user-attachments/files/25320185/Diseno.de.experimento.pptx)
 
+# 2. Refinamiento estrategia de pruebas
+
+[Estrategia de Pruebas](https://github.com/user-attachments/files/25320319/Estrategia.de.Pruebas.pdf)
+
+# 3. Plan de trabajo y tablero
+
+[tablero](https://github.com/users/helverinio/projects/2)
+
 
