@@ -70,3 +70,5 @@ Se incluyen los siguientes 2 experimentos para validar o refutar las hipótesis 
 [Tablero de actividades](https://github.com/users/helverinio/projects/2/views/1)
 
 # 5. Video con evidencias
+
+[Video evidencias](https://voicethread.com/myvoice/course/23596984?minimalNav=true)
