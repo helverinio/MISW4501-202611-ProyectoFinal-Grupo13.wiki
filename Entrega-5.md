@@ -50,9 +50,23 @@ Estados de reserva con hold de 15 min.
 [Documento - Diseño detallado de Arquitectura](https://github.com/user-attachments/files/25320513/Diseno_Detallado_Arquitectura.pptx)
 
 # 2. Diseño final de los experimentos que permitan validar o refutar las hipótesis de diseño
+  
+Se incluyen los siguientes 2 experimentos para validar o refutar las hipótesis de diseño.
+
+ ## Experimento Número 1:
+
+[Diseño de experimento_1.pdf](https://github.com/user-attachments/files/25463510/Diseno.de.experimento_opcion_A.pdf)
+
+## Experimento número 2
+
+[Diseño de experimento_2.pdf](https://github.com/user-attachments/files/25463513/Diseno.de.experimento_opcion_B.pdf)
+
 
 # 3. Versión 3 de la estrategia de pruebas
+[Estrategia de Pruebas.pdf](https://github.com/user-attachments/files/25463517/Estrategia.de.Pruebas.pdf)
 
 # 4. Plan de trabajo y tablero
+
+[Tablero de actividades](https://github.com/users/helverinio/projects/2/views/1)
 
 # 5. Video con evidencias
