@@ -1,7 +1,5 @@
 # 1. Documento de arquitectura refinado y detallado
 
- 1. Modelos de arquitectura, patrones detallados y experimento
-
 ## Modelos de arquitectura
 
 **Modelo de dominio**
