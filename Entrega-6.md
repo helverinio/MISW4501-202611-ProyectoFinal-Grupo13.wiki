@@ -18,6 +18,98 @@
 
 ## 2.3. Implementación de condiciones de usabilidad (Accesibilidad, Localización, Internacionalización)
 
+En esta iteración del prototipo versión web y móvil, se implementaron condiciones de usabilidad enfocadas en tres dimensiones clave: Accesibilidad (a11y), Localización (l10n) e Internacionalización (i18n).
+
+El objetivo fue garantizar que la solución no solo sea funcional, sino también inclusiva, adaptable a múltiples regiones y preparada para operar en diferentes idiomas.
+
+#### Accesibilidad (Accessibility – a11y)
+
+Se aplicaron principios de accesibilidad para asegurar que el sistema pueda ser utilizado por personas con diferentes capacidades y contextos tecnológicos.
+
+* **Navegación por teclado (Prototipo - Web)**
+
+> * Todos los elementos interactivos (botones, enlaces, inputs, modales) pueden ser utilizados mediante teclado.
+> * Se respeta un orden lógico de navegación con la tecla Tab.
+> * Los elementos presentan indicador visible de foco. 
+> * Los modales mantienen el foco interno hasta su cierre.
+
+<img width="588" height="91" alt="image" src="https://github.com/user-attachments/assets/b72941cf-3586-4654-bc33-4e824127520f" />
+
+* **Formularios accesibles**
+
+> * Todos los campos cuentan con label descriptivo.
+> * Los mensajes de error son claros y accionables.
+> * Se evita el uso exclusivo de color para indicar errores.
+
+<img width="435" height="395" alt="image" src="https://github.com/user-attachments/assets/53719c24-428e-49b0-ae8d-5e5d633a0104" />
+<img width="608" height="589" alt="image" src="https://github.com/user-attachments/assets/dc1e8715-28f3-4636-b45b-1b7566d2cc88" />
+
+
+* **Contraste y legibilidad**
+
+> * Se validó contraste adecuado entre texto y fondo.
+> * Tamaños de fuente legibles en web y móvil.
+> * Estados visibles: hover, focus, disabled y loading.
+
+<img width="328" height="57" alt="image" src="https://github.com/user-attachments/assets/bf5bd681-4af0-40f3-85de-f23ff187441d" />
+<img width="327" height="56" alt="image" src="https://github.com/user-attachments/assets/84b2b81f-d305-4c3a-ba31-7464e866a450" />
+<img width="326" height="54" alt="image" src="https://github.com/user-attachments/assets/b435bfe1-6181-4f9f-bc54-5d8a18a8ae26" />
+
+
+* **Retroalimentación al usuario**
+
+> * Estados de carga (loading / skeleton).
+> * Mensajes claros en ausencia de resultados.
+> * Confirmaciones explícitas en acciones críticas (ej. reserva o pago).
+
+<img width="519" height="265" alt="image" src="https://github.com/user-attachments/assets/2bf90ca1-281d-4e21-95e4-0daba18987dc" />
+
+#### Localización (Localization – l10n)
+
+Se implementaron configuraciones para adaptar el contenido según la región del usuario.
+
+* **Moneda y formato numérico**
+
+> * Los precios se muestran con símbolo y formato correspondiente al país.
+> * Separadores decimales y de miles configurables.
+> * Adaptación automática al cambiar región.
+
+
+<img width="437" height="179" alt="image" src="https://github.com/user-attachments/assets/0c2d5332-269d-456d-a0bf-aaaedd4a3b96" />
+
+#### Internacionalización (Internationalization – i18n)
+
+La arquitectura del frontend fue preparada para soportar múltiples idiomas sin modificar la lógica del sistema.
+
+* ** Externalización de textos**
+
+> * Los textos no están hardcodeados en los componentes.
+> * Uso de archivos de recursos por idioma (ej. ES / EN).
+> * Estructura preparada para agregar nuevos idiomas.
+> * Implementación de selector visible en web.
+> * Opción configurable desde configuración en móvil.
+> * Persistencia de idioma seleccionado.
+
+<img width="437" height="179" alt="image" src="https://github.com/user-attachments/assets/78075039-6cba-4ea0-9dea-76754355493b" />
+
+* **Adaptabilidad de interfaz**
+
+> * Componentes diseñados para soportar expansión de texto.
+> * Evita desbordamiento cuando el idioma cambia.
+> * Layout flexible y responsive.
+
+Conclusión
+
+El prototipo versión web y móvil incorpora condiciones fundamentales de usabilidad alineadas con estándares modernos de desarrollo digital.
+
+Se garantiza:
+
+* Inclusión mediante accesibilidad básica funcional.
+* Adaptación regional mediante localización.
+* Escalabilidad internacional mediante internacionalización.
+
+Estas capacidades permiten que la plataforma esté preparada para operar en múltiples países, monedas e idiomas, manteniendo coherencia visual, claridad de información y experiencia consistente para el usuario.
+
 # 3. Documento de arquitectura ajustado
 
 # 4. Plan de trabajo y tablero
