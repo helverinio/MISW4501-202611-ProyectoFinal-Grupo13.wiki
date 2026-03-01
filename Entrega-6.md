@@ -1,6 +1,16 @@
 # 1. Avance de la ejecución de los experimentos de arquitectura sobre validación de ASR
 
 ## 1.1. Avance en la ejecución de los experimentos que se realizaron para la validación de los ASR
+ * Diseño Experimento Número 1: [Diseño de experimento_1.pdf](https://github.com/user-attachments/files/25463510/Diseno.de.experimento_opcion_A.pdf)
+ * Diseño Experimento número 2:[Diseño de experimento_2.pdf](https://github.com/user-attachments/files/25463513/Diseno.de.experimento_opcion_B.pdf)
+
+  |Tarea|Esfuerzo Estimado|Esfuerzo desarrollado|
+  |--|--|--|
+  |E1 - Crear Base de datos para prueba del microservicio de reserva|2h|2h|
+  |E1 - Crear el microservicio de Reserva con la lógica de negocio necesaria|8h|6h|
+  |E1 - Realizar las pruebas solicitadas|2h|0h|
+  |E1 -  Generar reporte|2h|0h|
+
 * Avance de la Implementacion del Experimento 2 (Consistencia y resiliencia de pagos asíncronos):
 > * Link al repositorio: [Repo](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13)
 > * Notas:
