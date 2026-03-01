@@ -192,4 +192,6 @@ Estados de reserva con hold de 15 min.
 
 # 4. Plan de trabajo y tablero
 
+[tablero](https://github.com/users/helverinio/projects/2)
+
 # 5. Video con evidencias
