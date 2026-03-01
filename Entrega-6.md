@@ -1,8 +1,15 @@
 # 1. Avance de la ejecución de los experimentos de arquitectura sobre validación de ASR
 
 ## 1.1. Avance en la ejecución de los experimentos que se realizaron para la validación de los ASR
+* Avance de la Implementacion del Experimento 2 (Consistencia y resiliencia de pagos asíncronos):
+> * Link al repositorio: [Repo](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13)
+> * Notas:
+> > * Avance en la validación de la idempotencia
+> > * Pendiente: validación de la resiliencia
 
 ## 1.2. Avance del análisis de resultados y justificación de las decisiones de diseño frente a los ASR
+* Experimento 2 (Consistencia y resiliencia de pagos asíncronos):
+> * Al realizar la implementación del experimento, evidenciamos la necesidad de incorporar un webhook para recibir las actualizaciones de los pagos desde el servicio externo. Es importante aclarar que la implementación ya cuenta con este mecanismo de comunicación; sin embargo, la modificación de los diagramas se realizará en la entrega de la semana 7.
 
 # 2. Avances del prototipo versión web/móvil
 
