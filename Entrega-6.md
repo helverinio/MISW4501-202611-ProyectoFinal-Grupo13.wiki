@@ -7,9 +7,19 @@
   |Tarea|Esfuerzo Estimado|Esfuerzo desarrollado|
   |--|--|--|
   |E1 - Crear Base de datos para prueba del microservicio de reserva|2h|2h|
-  |E1 - Crear el microservicio de Reserva con la lógica de negocio necesaria|8h|6h|
+  |E1 - Crear el microservicio de Reserva con la lógica de negocio necesaria|8h|4h|
   |E1 - Realizar las pruebas solicitadas|2h|0h|
   |E1 -  Generar reporte|2h|0h|
+  |E2 - Desarrollo Base de Datos Reservas -Pagos|2h|2h|
+  |E2 - Desarrollo microservicio de Pagos -Pagos|12h|6h|
+  |E2 - Desarrollo microservicio de reservas con lógica de negocio|8h|8h|
+  |E2 - Desplegar el MessageBroker.|8h|4h|
+  |E2 - Desarrollo PSP externo que simule la operación de un PSP.|12h|10h|
+  |E2 -  Realización de pruebas.|6h|1h|
+  |E2 -  Reportes.|2h|0h|
+
+* Avance del experimento 1: 43%
+* Avance del experimento 2: 62%
 
 * Avance de la Implementacion del Experimento 2 (Consistencia y resiliencia de pagos asíncronos):
 > * Link al repositorio: [Repo](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13)
