@@ -195,3 +195,5 @@ Estados de reserva con hold de 15 min.
 [tablero](https://github.com/users/helverinio/projects/2)
 
 # 5. Video con evidencias
+
+[Video evidencias](https://voicethread.com/myvoice/thread/32991350/187158908?minimalNav=true)
