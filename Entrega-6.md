@@ -138,7 +138,8 @@ Se garantiza:
 Estas capacidades permiten que la plataforma esté preparada para operar en múltiples países, monedas e idiomas, manteniendo coherencia visual, claridad de información y experiencia consistente para el usuario.
 
 # 3. Documento de arquitectura ajustado
-
+ 
+**Aun no se realizan ajustes de arquitectura**
 
 ## Modelos de arquitectura
 
