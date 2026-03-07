@@ -109,7 +109,9 @@ El uso de esta herramienta permitió identificar y corregir problemas de accesib
 
 **Las incidencias del reporte, se reconocieron como falsos positivos de la herramienta**
 
-* Sistema de diseño: https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/Design-System.html
+## Sistema de diseño
+
+https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/Design-System.html
 
 
 
