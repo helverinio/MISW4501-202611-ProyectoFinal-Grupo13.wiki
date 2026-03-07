@@ -16,7 +16,8 @@
 * [Experimento_roomhold_all_results_800_57s](https://uniandes-my.sharepoint.com/:x:/r/personal/f_suarezb_uniandes_edu_co/Documents/Proyecto%20Final%20-%20Grupo%2013/Evidencia_de_pruebas_entrega_7_v2/Jmeter/results_hold_800_57_secs/[Experimento_roomhold_all_results_800_57s.csv](https://uniandes-my.sharepoint.com/:x:/r/personal/f_suarezb_uniandes_edu_co/Documents/Proyecto%20Final%20-%20Grupo%2013/Evidencia_de_pruebas_entrega_7_v2/Jmeter/results_hold_800_57_secs/Experimento_roomhold_all_results_800_57s.csv?d=waeebca0534424ae8b5f57d9f14f6705e&csf=1&web=1&e=jeqZU6)?d=waeebca0534424ae8b5f57d9f14f6705e&csf=1&web=1&e=jeqZU6)
 
 ### Experimento B
-[Informe Experimento B TravelHub ](https://github.com/user-attachments/files/25817985/Informe_Experimento_B_TravelHub.pdf)
+
+[Informe Experimento B TravelHub ](https://github.com/user-attachments/files/25820190/Informe_Experimento_B_TravelHub.pdf)
 
 [Informe Experimento B Travel - Prueba de Resiliencia del Microservicio de Pagos.pdf](https://github.com/user-attachments/files/25817998/Informe_Experimento_B_Travel.-.Prueba.de.Resiliencia.del.Microservicio.de.Pagos.pdf)
 
