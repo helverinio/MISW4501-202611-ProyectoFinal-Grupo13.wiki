@@ -72,7 +72,44 @@ El análisis se basa principalmente en las **Web Content Accessibility Guideline
 
 El uso de esta herramienta permitió identificar y corregir problemas de accesibilidad desde la etapa de diseño, contribuyendo a crear una interfaz más inclusiva y alineada con buenas prácticas de usabilidad y accesibilidad digital.
 
+ **Análisis de Accesibilidad sobre las paginas**
+| Plataforma | Página                      | URL                                                                 |
+|------------|-----------------------------|---------------------------------------------------------------------|
+| móvil      | Search                      | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accesibility-movil-search.html |
+| admin      | Dashboard                   | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-admin-dashboard.html |
+| admin      | Login                       | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-admin-login.html |
+| admin      | Reservation Detail          | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-admin-reservationdetail.html |
+| admin      | Reservation Reviews         | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-admin-reservationreviews.html |
+| admin      | Reservations                | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-admin-reservations.html |
+| admin      | Revenue                     | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-admin-revenue.html |
+| móvil      | Booking                     | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-movil-booking.html |
+| móvil      | Cancel Reservation          | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-movil-cancelreservation.html |
+| móvil      | Check-in Complete           | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-movil-checkincomplete.html |
+| móvil      | Confirm Identity            | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-movil-confirmidentity.html |
+| móvil      | Hotel Detail                | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-movil-hoteldetail.html |
+| móvil      | Login                       | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-movil-login.html |
+| móvil      | Modify Reservation          | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-movil-modifyreservation.html |
+| móvil      | My Reservations             | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-movil-myreservations.html |
+| móvil      | Payment Confirmed           | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-movil-paymentconfirmed.html |
+| móvil      | Payment Pending             | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-movil-paymentpending.html |
+| móvil      | Profile                     | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-movil-profile.html |
+| móvil      | Reservation Detail          | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-movil-reservationdetail.html |
+| móvil      | Search Result               | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-movil-searchresult.html |
+| web        | Hotel Detail                | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-web--hoteldetail.html |
+| web        | Booking Confirmed           | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-web-booking%20confirmed.html |
+| web        | Cancel Reservation          | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-web-cancelreservation.html |
+| web        | Home                        | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-web-home.html |
+| web        | Login                       | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-web-login.html |
+| web        | Modify Reservation          | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-web-modifyreservation.html |
+| web        | Payment Cancelled           | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-web-paymentcancelled.html |
+| web        | Payment Pending             | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-web-paymentpending.html |
+| web        | Reservations                | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-web-reservations.html |
+| web        | Search Response             | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-web-search-response.html |
+| web        | Search                      | https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/accessibility-web-search.html |
 
+**Las incidencias del reporte, se reconocieron como falsos positivos de la herramienta**
+
+* Sistema de diseño: https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/Design-System.html
 
 
 
