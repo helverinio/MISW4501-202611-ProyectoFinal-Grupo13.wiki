@@ -36,4 +36,43 @@
 
 ## Usabilidad, Localización e Internacionalización
 
+[Implementación de condiciones de usabilidad (Accesibilidad, Localización, Internacionalización)](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/wiki/Entrega-6#23-implementaci%C3%B3n-de-condiciones-de-usabilidad-accesibilidad-localizaci%C3%B3n-internacionalizaci%C3%B3n)
+
+####Internacionalización:
+
+<img width="364" height="146" alt="image" src="https://github.com/user-attachments/assets/55ba24a1-97c1-4cfe-90ed-2f0239da5140" />
+
+En los tres prototipos de dará soporte a US English, ES, Español y BR Portugues
+
+
+<img width="30%" alt="7d7e53b8a0-6842b2687b8b012cc627" src="https://github.com/user-attachments/assets/f64c1878-7770-4a8d-adcc-4099099205d4" />
+<img width="30%"  alt="96efb7ea28-11643930d9d36976a709" src="https://github.com/user-attachments/assets/6ad43471-e133-48cf-bdc6-b1dd5818ff54" />
+<img width="30%"  alt="d17ecaf460-4f0abf82adbc5e1fd3b0" src="https://github.com/user-attachments/assets/2d19d9a0-0eb5-425b-9df9-eeae58e50555" />
+
+#### Localización
+
+En los tres prototipos se dará soporte a las siguientes monedas:
+
+<img width="692" height="213" alt="image" src="https://github.com/user-attachments/assets/08f82415-6dbc-477b-9036-5deb18e72633" />
+
+| Moneda | Código | País principal |
+|------|------|------|
+| Dólar estadounidense | USD | Internacional / referencia |
+| Peso argentino | ARS | Argentina |
+| Peso chileno | CLP | Chile |
+| Sol peruano | PEN | Perú |
+| Peso colombiano | COP | Colombia |
+| Peso mexicano | MXN | México |
+
+#### Accesibilidad
+
+Para evaluar las condiciones de accesibilidad del prototipo se utilizó el plugin **A11y Auditor** en Figma. Esta herramienta permite analizar elementos de la interfaz como colores, contraste de texto, jerarquías visuales y componentes interactivos, identificando posibles problemas que podrían afectar a usuarios con discapacidades visuales o dificultades de percepción.
+
+El análisis se basa principalmente en las **Web Content Accessibility Guidelines (WCAG) 2.1**, establecidas por el **World Wide Web Consortium (W3C)**, que definen estándares internacionales para el diseño de interfaces accesibles. En particular, se verificaron aspectos como la **relación de contraste mínima de 4.5:1 para texto normal**, asegurando que la información sea legible para la mayoría de los usuarios.
+
+El uso de esta herramienta permitió identificar y corregir problemas de accesibilidad desde la etapa de diseño, contribuyendo a crear una interfaz más inclusiva y alineada con buenas prácticas de usabilidad y accesibilidad digital.
+
+
+
+
 
