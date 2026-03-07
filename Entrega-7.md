@@ -3,9 +3,9 @@
 
 # Resultados finales de experimentación
 
-## Experimento A:
+### Experimento A:
 
-## Experimento B
+### Experimento B
 [Informe Experimento B TravelHub ](https://github.com/user-attachments/files/25817985/Informe_Experimento_B_TravelHub.pdf)
 
 [Informe Experimento B Travel - Prueba de Resiliencia del Microservicio de Pagos.pdf](https://github.com/user-attachments/files/25817998/Informe_Experimento_B_Travel.-.Prueba.de.Resiliencia.del.Microservicio.de.Pagos.pdf)
