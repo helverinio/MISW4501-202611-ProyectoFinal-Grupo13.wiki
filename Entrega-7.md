@@ -30,8 +30,7 @@
 
 Flujo de pago asíncrono usando colas AWS MQ.
 
-<img width="1349" height="635" alt="image" src="https://github.com/user-attachments/assets/45f8f5d4-ae91-4682-8ca4-d16377682bb7" />
-
+<img width="1181" height="1090" alt="procesamiento pagos" src="https://github.com/user-attachments/assets/7147da2d-2883-4b60-80a4-ca440b60c034" />
 
 **Diagrama de Estado reserva**
 
