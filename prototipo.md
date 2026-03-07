@@ -26,6 +26,16 @@
 
 <img width="704" height="813" alt="image" src="https://github.com/user-attachments/assets/6d013d11-6912-4e8c-984a-06a24241e704" />
 
+## Prototipo movil:
+
+* Incluye login, busqueda, reserva pago y checkin  
+[Prototipo movil](https://www.figma.com/proto/VV07DbXSsg23RJ2eJuCk5S/TravelHub?node-id=66-1159&p=f&t=mHvdOYxD63i4N85h-0&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=73%3A893&show-proto-sidebar=1)
+
+* Notificaciones push:
+[Prototipo notificaciones](https://www.figma.com/proto/VV07DbXSsg23RJ2eJuCk5S/TravelHub?node-id=66-1159&p=f&t=mHvdOYxD63i4N85h-0&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=156%3A2514&show-proto-sidebar=1)
+
+
+
 
 
 
