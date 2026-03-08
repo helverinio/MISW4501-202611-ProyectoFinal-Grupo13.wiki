@@ -96,3 +96,5 @@ Estados de reserva con hold de 15 min.
 [Board Jira](https://team13-final-project.atlassian.net/jira/software/projects/TFP/boards/1/backlog)
 
 # Showcase
+
+[Video Entrega7](https://voicethread.com/myvoice/thread/33017204/187361434?minimalNav=true)
