@@ -5,6 +5,8 @@
 
 ### Experimento A:
 
+[Informe Experimento A TravelHub](https://github.com/user-attachments/files/25820601/Informe_Experimento_A_TravelHub.pdf)
+
 **Documentos de Referencia JMeter**
 
 * [ExperimentoA_roomhold_all_results_201_14s](https://uniandes-my.sharepoint.com/:x:/r/personal/f_suarezb_uniandes_edu_co/Documents/Proyecto%20Final%20-%20Grupo%2013/Evidencia_de_pruebas_entrega_7_v2/Jmeter/results_hold_201_14_secs/[ExperimentoA_roomhold_all_results_201_14s.csv](https://uniandes-my.sharepoint.com/:x:/r/personal/f_suarezb_uniandes_edu_co/Documents/Proyecto%20Final%20-%20Grupo%2013/Evidencia_de_pruebas_entrega_7_v2/Jmeter/results_hold_201_14_secs/ExperimentoA_roomhold_all_results_201_14s.csv?d=w50791586d5994fd49e9b640f0447312d&csf=1&web=1&e=2LU89L)?d=w50791586d5994fd49e9b640f0447312d&csf=1&web=1&e=2LU89L)
