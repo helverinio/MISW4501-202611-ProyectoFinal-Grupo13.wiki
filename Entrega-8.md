@@ -12,6 +12,10 @@
 
 [Prototipo web](https://www.figma.com/proto/VV07DbXSsg23RJ2eJuCk5S/TravelHub?node-id=49-21&p=f&t=mHvdOYxD63i4N85h-0&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=53%3A531)
 
+
+* Intenacionalización
+[Internacionalizacion ejemplo](https://www.figma.com/proto/VV07DbXSsg23RJ2eJuCk5S/TravelHub?node-id=49-21&p=f&t=TUv0m0v1y8fCeuiU-0&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=224%3A287&show-proto-sidebar=1)
+
 #### Prototipo portal:
 
 [Prototipo Portal](https://www.figma.com/proto/VV07DbXSsg23RJ2eJuCk5S/TravelHub?node-id=0-1&p=f&t=mHvdOYxD63i4N85h-0&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=16%3A2)
@@ -24,8 +28,6 @@
 * Notificaciones push:
 [Prototipo notificaciones](https://www.figma.com/proto/VV07DbXSsg23RJ2eJuCk5S/TravelHub?node-id=66-1159&p=f&t=mHvdOYxD63i4N85h-0&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=156%3A2514&show-proto-sidebar=1)
 
-* Intenacionalización
-[Internacionalizacion ejemplo](https://www.figma.com/proto/VV07DbXSsg23RJ2eJuCk5S/TravelHub?node-id=49-21&p=f&t=TUv0m0v1y8fCeuiU-0&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=224%3A287&show-proto-sidebar=1)
 
 ## Se incluye la documentación técnica 
 
