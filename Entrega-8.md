@@ -2,6 +2,8 @@
 
 # Historias de usuario detalladas del Sprint 1 del Proyecto 2 
 
+[Historias de Usuario Sprint 1](https://team13-final-project.atlassian.net/jira/software/projects/TFP/boards/1/backlog)
+
 # Presentación del prototipo web/móvil final 
 
 # Se incluyen el prototipo final 
