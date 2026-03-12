@@ -19,3 +19,4 @@ Integrantes:
 - Entrega 5: [Entrega5](Entrega-5)
 - Entrega 6: [Entrega6](Entrega-6)
 - Entrega 7: [Entrega7](Entrega-7)
+- Entrega 8: [Entrega8](Entrega-8)
