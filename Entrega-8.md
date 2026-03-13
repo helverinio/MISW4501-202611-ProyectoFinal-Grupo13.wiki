@@ -1,5 +1,13 @@
 # Documento final de arquitectura Proyecto I 
 
+## Modelo de arquitectura - ajustes
+
+### Diagrama de secuencias ajustado
+
+Flujo de pago asíncrono usando colas AWS MQ.
+
+<img width="1092" height="1340" alt="image" src="https://github.com/user-attachments/assets/ad641e66-f0c4-43c7-89b4-2ac4d99c8936" />
+
 # Historias de usuario detalladas del Sprint 1 del Proyecto 2 
 
 [Historias de Usuario Sprint 1](https://team13-final-project.atlassian.net/jira/software/projects/TFP/boards/1/backlog)
