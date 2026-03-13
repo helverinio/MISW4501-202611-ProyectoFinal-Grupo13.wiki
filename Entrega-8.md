@@ -36,14 +36,9 @@ Flujo de pago asíncrono usando colas AWS MQ.
 * Notificaciones push:
 [Prototipo notificaciones](https://www.figma.com/proto/VV07DbXSsg23RJ2eJuCk5S/TravelHub?node-id=66-1159&p=f&t=mHvdOYxD63i4N85h-0&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=156%3A2514&show-proto-sidebar=1)
 
-
-## Se incluye la documentación técnica 
-
 #### Sistema de diseño
 
 https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/Design-System.html
-
-## Se incluye la guía de usuario 
 
 # Documento de lecciones aprendidas Proyecto I 
 
