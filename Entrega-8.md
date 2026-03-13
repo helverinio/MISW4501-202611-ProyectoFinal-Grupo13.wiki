@@ -6,7 +6,8 @@
 
 Flujo de pago asíncrono usando colas AWS MQ.
 
-<img width="1092" height="1340" alt="image" src="https://github.com/user-attachments/assets/ad641e66-f0c4-43c7-89b4-2ac4d99c8936" />
+<img width="1445" height="1599" alt="image" src="https://github.com/user-attachments/assets/704521a6-2ceb-49b7-a45b-1eecd170b8ec" />
+
 
 # Historias de usuario detalladas del Sprint 1 del Proyecto 2 
 
