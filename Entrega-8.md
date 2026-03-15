@@ -67,6 +67,7 @@ https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/Design-System
 
 # Documento de lecciones aprendidas Proyecto I 
 
+[Documento de lecciones aprendidas](lecciones-aprendidas)
 # Plan de trabajo y tablero cerrados  
 
 [Jira](https://team13-final-project.atlassian.net/jira/software/projects/TFP/boards/1/backlog)
