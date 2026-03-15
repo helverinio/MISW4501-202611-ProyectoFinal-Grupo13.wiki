@@ -15,7 +15,7 @@ Flujo de pago asíncrono usando colas AWS MQ.
 
 # Presentación del prototipo web/móvil final 
 
-## Se incluyen el prototipo final 
+## Prototipo final 
 
 #### Prototipo web:
 
@@ -40,6 +40,14 @@ Flujo de pago asíncrono usando colas AWS MQ.
 #### Sistema de diseño
 
 https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/Design-System.html
+
+## Documentación técnica
+
+[Documentación técnica](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/blob/main/docs/GUIA_INSTALACION_LOCAL.md)
+
+##  Guía de usuario
+
+[Guía de usuario](https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/index.html)
 
 # Documento de lecciones aprendidas Proyecto I 
 
