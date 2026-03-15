@@ -63,7 +63,7 @@ https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/Design-System
 
 # Estrategia de pruebas
 
-[Estrategia de Pruebas.pdf](https://github.com/user-attachments/files/26008660/Estrategia.de.Pruebas.pdf)
+[Estrategia de Pruebas.pdf](https://github.com/user-attachments/files/26010304/Estrategia.de.Pruebas.pdf)
 
 # Documento de lecciones aprendidas Proyecto I 
 
