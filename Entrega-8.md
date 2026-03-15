@@ -65,7 +65,7 @@ https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/Design-System
 
 [Estrategia de Pruebas.pdf](https://github.com/user-attachments/files/26010308/Estrategia.de.Pruebas.pdf)
 
-# Estrategia de pruebas- ajustes finales
+# Experimento - ajustes finales
 
 [Evidencia de Prueba: Payment Abandonment Test Flow](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/blob/main/docs/EVIDENCIA_PAYMENT_ABANDONMENT_TEST.md)
 
