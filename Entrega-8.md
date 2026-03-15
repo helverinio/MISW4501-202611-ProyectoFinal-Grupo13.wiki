@@ -53,4 +53,8 @@ https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/Design-System
 
 # Plan de trabajo y tablero cerrados  
 
+[Jira](https://team13-final-project.atlassian.net/jira/software/projects/TFP/boards/1/backlog)
+
+[Board Github](https://github.com/users/helverinio/projects/2)
+
 # Video con evidencias 
