@@ -80,3 +80,5 @@ https://helverinio.github.io/MISW4501-202611-ProyectoFinal-Grupo13/Design-System
 [Board Github](https://github.com/users/helverinio/projects/2)
 
 # Video con evidencias 
+
+[Evidencias](https://voicethread.com/myvoice/thread/33045154/187604451?minimalNav=true)
