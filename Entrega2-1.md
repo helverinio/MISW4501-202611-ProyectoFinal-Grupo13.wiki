@@ -36,8 +36,32 @@ Para el **Sprint 1** definimos una rama adicional llamada `feature/sprint1`. Est
 En resumen, `feature/sprint1` no reemplaza GitFlow, sino que actúa como un **punto de control de integración del sprint**, útil para organizar la entrega y asegurar que lo presentado al monitor corresponda exactamente al alcance comprometido.
 
 ### Ejecución de pruebas  (10 puntos) 
+
+Para la semana 1, y de acuerdo con el plan de trabajo y la estrategia de pruebas definida, se llevó a cabo la implementación de pruebas unitarias sobre los diferentes microservicios que componen la solución.
+
+Si bien la estrategia de pruebas no contemplaba esta cobertura en todos los microservicios, el equipo adoptó como criterio de calidad mantener una cobertura mínima del 80% en todos los microservicios desarrollados.
+
+Este nivel de cobertura se ha garantizado de manera continua mediante la integración de procesos automatizados en los flujos de integración continua, particularmente a través de las acciones configuradas en GitHub, las cuales se ejecutan para cada microservicio y permiten validar tanto la correcta ejecución de las pruebas como el cumplimiento de los umbrales de cobertura establecidos.
+
+La evidencia de esta ejecucion esta en las acciones de github en el paso **Run unit test with coverage** [actions](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/actions)
+
+Ejemplo:
+
+<img width="893" height="766" alt="image" src="https://github.com/user-attachments/assets/bff45485-ac38-468b-b9dd-74ddca218d43" />
+
 ### Peer review (opcional) 
+
+Para las integraciones a develop y main, es necesario hacer review de un compañero, como politica implementada y oblicatoria dentro del PR. 
+
+Ejemplo [PR code review](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/pull/80)
+
+<img width="1360" height="399" alt="image" src="https://github.com/user-attachments/assets/ab0051b5-b338-42e6-974a-bf2fcb43e364" />
+
 ### Revisión automática de código (opcional) 
+
+Se utiliza Copilot en algunas ejecuciones de codigo para validar los cambios. Sin embargo no se adopto formalmente dado que tiene un consumo alto en tiempo de acciones sobre la plataforma que probablemente sobrepase la opcion free(1000 min).
+
+Ejemplo [PR with copilot](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/pull/103)
 
 # Evidencias de avance semanal (15 puntos) 
 
