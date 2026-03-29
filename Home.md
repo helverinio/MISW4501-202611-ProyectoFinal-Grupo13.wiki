@@ -20,3 +20,7 @@ Integrantes:
 - Entrega 6: [Entrega6](Entrega-6)
 - Entrega 7: [Entrega7](Entrega-7)
 - Entrega 8: [Entrega8](Entrega-8)
+
+## Entregas Proyectos 2
+- Entrega 1: [Entrega1](Entrega2-1)
+
