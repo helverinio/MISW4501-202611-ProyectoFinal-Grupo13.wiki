@@ -341,10 +341,27 @@ El workflow de CD se encuentra en:
 ## 8. Referencias Rápidas en el codigo
 
 | Componente | Ubicación | 
-|-----------|-----------|-------------|
+|-----------|-----------|
 | Workflows base | `.github/workflows/` |
 | Servicios Python | `microservices/*/` | 
 | Aplicaciones Angular | `frontends/*/` | 
 | Infraestructura Terraform | `infra/aws/terraform/` |
 | Secrets & Variables | GitHub Settings > Secrets/Variables | 
 | Task Definitions | `infra/aws/terraform/taskdefs/` | 
+
+Evidencias: 
+* [Actions](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/actions)
+* [Ejemplo action backend](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/actions/runs/23699237983/job/69039881861)
+* [Ejemplo action frontend](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/actions/runs/23699491559/job/69040519745)
+* [Ejemplo CD](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/actions/runs/23607621970/job/68754595440)
+
+<img width="975" height="412" alt="image" src="https://github.com/user-attachments/assets/7d92214c-6be1-4091-9722-1d27e1759d3f" />
+
+<img width="975" height="251" alt="image" src="https://github.com/user-attachments/assets/0220d631-b285-41b3-8c31-66bb572f56c8" />
+
+<img width="975" height="191" alt="image" src="https://github.com/user-attachments/assets/49d0b457-b1a7-4150-bd29-34c3e98d6a55" />
+
+<img width="975" height="188" alt="image" src="https://github.com/user-attachments/assets/37795cf5-7194-4a1d-9516-6bedc1fc08de" />
+
+
+
