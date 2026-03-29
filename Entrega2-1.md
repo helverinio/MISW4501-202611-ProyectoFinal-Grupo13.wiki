@@ -1,6 +1,8 @@
 # Configuración del ambiente de trabajo DevOps (55 puntos) 
 
 ### Parametrización de integración continua / despliegue continuo (10 puntos) 
+ *  [Estrategia CI/CD implementada](estrategiacicd)
+
 ### Sprint Backlog y asignación por integrante (10 puntos) 
 ### Commits / pullrequest (15 puntos) 
 ### Flujo de trabajo y estrategia de versionamiento (10 puntos) 
