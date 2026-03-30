@@ -81,6 +81,7 @@ En consecuencia, las métricas y gráficas de reporte correspondientes a la prim
 
 ### Value chart (5 puntos) 
 
+
 # Tablero del Proyecto (15 puntos) 
 
 [JIRA](https://team13-final-project.atlassian.net/jira/software/projects/TFP/boards/1)
