@@ -83,10 +83,13 @@ En consecuencia, las métricas y gráficas de reporte correspondientes a la prim
 
 # Tablero del Proyecto (15 puntos) 
 
-https://team13-final-project.atlassian.net/jira/software/projects/TFP/boards/1
+[JIRA](https://team13-final-project.atlassian.net/jira/software/projects/TFP/boards/1)
+
+[GITHUB](https://github.com/users/helverinio/projects/2)
 
 # Video con evidencias (15 puntos)
 
 https://voicethread.com/myvoice/thread/33045154/187604451?minimalNav=true
+
 
 [Evidencia movil](https://uniandes-my.sharepoint.com/:v:/r/personal/f_suarezb_uniandes_edu_co/Documents/Proyecto%20Final%20-%20Grupo%2013/Desarrollo%20movil/Semana%201%20Evidencia%20desarrollo%20mobil.mp4?csf=1&web=1&e=TyMFuB)
