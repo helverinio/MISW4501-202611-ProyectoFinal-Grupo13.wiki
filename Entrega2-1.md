@@ -65,9 +65,21 @@ Ejemplo [PR with copilot](https://github.com/helverinio/MISW4501-202611-Proyecto
 
 # Evidencias de avance semanal (15 puntos) 
 
+Dado que se ha completado la primera semana del sprint, con una duración total de dos semanas, se logró un avance significativo en el desarrollo de la mayoría de las funcionalidades planificadas. En particular, se evidencian progresos importantes en los módulos de autenticación (login), búsqueda y visualización de detalles.
+
+No obstante, ninguna de las funcionalidades ha sido considerada como finalizada bajo los criterios establecidos en la Definition of Done (DoD). Esto se debe a que, durante el proceso de despliegue en AWS, aún persisten inconvenientes en la correcta comunicación e integración entre los servicios, lo cual impide validar completamente el funcionamiento end-to-end del sistema. Actualmente, el equipo se encuentra trabajando en la resolución de estos problemas de despliegue e integración.
+
+En consecuencia, las métricas y gráficas de reporte correspondientes a la primera semana del sprint reflejan un avance en cero en términos de funcionalidades completadas, dado que ninguna cumple aún con los criterios definidos para su finalización.
+
 ### Burndown chart (5 puntos) 
+
+<img width="1435" height="707" alt="image" src="https://github.com/user-attachments/assets/e81f0213-a0b5-40be-bdc7-adc324fd07ff" />
+
 ### Velocity chart (5 puntos) 
-### # Value chart (5 puntos) 
+
+<img width="609" height="350" alt="image" src="https://github.com/user-attachments/assets/7698807d-6b96-4dd8-a04a-7d2a39511952" />
+
+### Value chart (5 puntos) 
 
 # Tablero del Proyecto (15 puntos) 
 
