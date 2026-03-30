@@ -81,6 +81,40 @@ En consecuencia, las métricas y gráficas de reporte correspondientes a la prim
 
 ### Value chart (5 puntos) 
 
+| Sprint | Historia de Usuario | Business Value |
+|--------|--------------------|----------------|
+| 1 | HU-M-26 Búsqueda de hospedaje desde la app | 7 |
+| 1 | HU-W-19 - Creación de reservas | 10 |
+| 1 | TFP-15.1 HU-W-19 - Carrito de reserva con hold temporal | 10 |
+| 1 | HU-M-34 Login de Usuario viajero desde la app | 1 |
+| 1 | HU-W-13 Cancelación de una reserva Web | 3 |
+| 1 | HU-W-32 Login de Usuario viajero | 1 |
+| 1 | HU-W-17 Búsqueda avanzada de hospedaje | 7 |
+| 1 | HU-W-18 Visualización del detalle de la propiedad | 7 |
+| 1 | TFP-15.2 HU-W-19 Confirmación visual y por correo electrónico | 3 |
+| 2 | HU-W-20 Integración con proveedor de pago - backend | 10 |
+| 2 | HU-M-28 Detalle y creación de reserva app móvil | 10 |
+| 2 | HU-M-27 Visualización y gestión de reservas | 3 |
+| 2 | HU-W-11 Consulta de "Mis Reservas" Web | 1 |
+| 2 | HU-P-21 Login y autenticación de administrador | 1 |
+| 2 | TFP-130 HU-W-20.1 Integración Front proveedor | 1 |
+| 2 | HU-P-25 Gestión de tarifa | 3 |
+| 2 | TFP-131 HU-W-20.2 Integración Front TravelHub | 1 |
+| 2 | HU-P-22 Dashboard de Reservas | 3 |
+| 3 | HU-W-31 Registro de Usuario viajero | 1 |
+| 3 | HU-M-33 Registro de Usuario viajero desde la app | 1 |
+| 3 | HU-P-23 Detalle de reserva con opción confirmar/rechazar | 3 |
+| 3 | HU-P-24 Reporte de ingresos por mes gráfico y tabla | 3 |
+| 3 | HU-M-29 Notificaciones push app móvil | 1 |
+| 3 | HU-M-30 Check-in mediante código QR | 1 |
+| 3 | HU-W-15 Notificaciones de estado Web | 1 |
+| 3 | HU-M-12 Consulta de "Mis Reservas" Móvil | 3 |
+| 3 | HU-M-14 Cancelación de una reserva Móvil | 3 |
+| 3 | HU-W-34 Calificar hotel | 1 |
+| **Total** |  | **100** |
+
+<img width="752" height="452" alt="image" src="https://github.com/user-attachments/assets/39dc4637-c22f-4827-805d-efd888268591" />
+
 
 # Tablero del Proyecto (15 puntos) 
 
