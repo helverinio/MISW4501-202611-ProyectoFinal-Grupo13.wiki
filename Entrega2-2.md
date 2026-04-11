@@ -11,9 +11,9 @@
 
 ### Release Notes
 
-Fecha de publicación: 2026-04-12
-Producto: TravelHub  
-Versión global de producto: `v0.1.0`
+* Fecha de publicación: 2026-04-12
+* Producto: TravelHub  
+* Versión global de producto: `v0.1.0`
 
 #### Resumen
 Esta entrega corresponde al **Sprint 1** del PoC e incluye capacidades base de autenticación, búsqueda, detalle de propiedad, flujo de reserva y cancelación en Web, además de login y búsqueda en App Móvil.
