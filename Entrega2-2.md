@@ -1,6 +1,6 @@
 # Evidencias de avance DevOps
 
-### Commits / pullrequest (10 puntos)
+### Commits / pullrequest
 * [Commits sobre rama main](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/commits/main)
 * [PR](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/pulls?q=is%3Apr+is%3Aclosed)
 
