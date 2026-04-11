@@ -23,4 +23,5 @@ Integrantes:
 
 ## Entregas Proyectos 2
 - Entrega 1: [Entrega1](Entrega2-1)
+- Entrega 2: [Cierre sprint1](Entrega2-2)
 
