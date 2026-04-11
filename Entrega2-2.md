@@ -7,6 +7,7 @@
 ### Flujo de trabajo y estrategia de versionamiento  (5 puntos) 
 
 [Flujo de trabajo](flujodetrabajo)
+[Estrategia de versionamiento](estrategiaversionamiento)
 
 ## Ejecución de pruebas  (10 puntos) 
 
