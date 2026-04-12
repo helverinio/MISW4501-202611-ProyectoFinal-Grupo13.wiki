@@ -159,6 +159,8 @@ https://team13-final-project.atlassian.net/jira/software/projects/TFP/boards/1/b
 
 # Video con evidencias incluido funcionalidad (15 puntos) 
 
+[video voice thread](https://voicethread.com/myvoice/thread/33147182)
+
 ### [Portal Web]
 * [url del portal web](https://d3hkc7ho8q0zd0.cloudfront.net/)
 * Usuario: juan.perez@example.com
