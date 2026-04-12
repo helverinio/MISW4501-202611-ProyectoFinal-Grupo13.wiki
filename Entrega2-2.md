@@ -153,3 +153,14 @@ https://team13-final-project.atlassian.net/jira/software/projects/TFP/boards/1/b
 # Tablero del Proyecto (10 puntos) 
 
 # Video con evidencias incluido funcionalidad (15 puntos) 
+
+### [Portal Web]
+* [url del portal web](https://d3hkc7ho8q0zd0.cloudfront.net/)
+* Usuario: juan.perez@example.com
+* Password: SecurePassword123!
+
+### [App movil]
+
+* Archivo APK de la aplicación: [20260410_1_Travel_Hub.apk](https://uniandes-my.sharepoint.com/:u:/g/personal/f_suarezb_uniandes_edu_co/IQCSbE0ulrsvRrLMZctLEZaPAY1E0SNy0kCR6hmdrTs01IQ?e=Iq1Mzb)
+* Username: [orlando@example.com](mailto:orlando@example.com)
+* Contraseña: password2
