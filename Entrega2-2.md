@@ -153,6 +153,10 @@ https://team13-final-project.atlassian.net/jira/software/projects/TFP/boards/1/b
 
 # Tablero del Proyecto (10 puntos) 
 
+[JIRA](https://team13-final-project.atlassian.net/jira/software/projects/TFP/boards/1/backlog)
+
+[GITHUB](https://github.com/users/helverinio/projects/2)
+
 # Video con evidencias incluido funcionalidad (15 puntos) 
 
 ### [Portal Web]
