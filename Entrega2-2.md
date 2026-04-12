@@ -71,6 +71,8 @@ Esta entrega corresponde al **Sprint 1** del PoC e incluye capacidades base de a
 
 ##### Pruebas Manuales
 
+Se reportan los siguientes errores:
+
 |ID|Plataforma|Descripción|link|
 |--|--|--|--|
 |01|Movil|Login con usuario genera error|[ID](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/issues/131?reload=1)|
