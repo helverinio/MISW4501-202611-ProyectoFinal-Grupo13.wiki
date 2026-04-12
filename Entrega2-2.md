@@ -68,6 +68,10 @@ Esta entrega corresponde al **Sprint 1** del PoC e incluye capacidades base de a
 * **usuarios**
 <img width="868" height="761" alt="image" src="https://github.com/user-attachments/assets/bb0da3e8-757c-44c3-847c-476be4d0c335" />
 
+##### Pruebas E2E
+
+https://github.com/user-attachments/assets/851e06ef-c8a9-4663-84b7-060acf0e45cb
+
 
 ##### Pruebas Manuales
 
