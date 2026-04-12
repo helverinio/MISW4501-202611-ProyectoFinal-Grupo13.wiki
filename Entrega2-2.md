@@ -80,10 +80,10 @@ Se reportan los siguientes errores:
 # Evidencias de cierre sprint (30 puntos) 
 
 ## Burndown chart (5 puntos) 
-<img width="3133" height="794" alt="image" src="https://github.com/user-attachments/assets/8c5643f6-9352-4409-a7f1-4ec6c3c5dc05" />
+<img  alt="image" src="https://github.com/user-attachments/assets/8c5643f6-9352-4409-a7f1-4ec6c3c5dc05" />
 
 ## Velocity chart (5 puntos) 
-<img width="3178" height="713" alt="image" src="https://github.com/user-attachments/assets/ebb149ed-e12d-468e-957f-6041435b80ac" />
+<img alt="image" src="https://github.com/user-attachments/assets/ebb149ed-e12d-468e-957f-6041435b80ac" />
 
 ## Value chart (5 puntos) 
 
