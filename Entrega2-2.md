@@ -125,6 +125,24 @@ Se reportan los siguientes errores:
 
 ## Codecoverage chart (5 puntos) 
 
+| Microservicio | Tests (passed) | Cobertura total |
+|---|---:|---:|
+| usuarios | 54 | 94% |
+| reservas | 86 | 83% |
+| pagos | 22 | 82% |
+| ext-payments | 11 | 86% |
+| gateway | 156 | 83% |
+
+**Total tests ejecutados:** 329
+
+**Cobertura agregada (ponderada por lineas):** 85%
+
+- Lineas totales medidas: 3295
+- Lineas cubiertas: 2791
+- Lineas no cubiertas: 504
+
+<img width="913" height="649" alt="image" src="https://github.com/user-attachments/assets/84a4cbc3-e089-4c65-85ec-748c69e467b0" />
+
 ## Retrospectiva (5 puntos) 
 
 # Historias de usuario detalladas del Sprint 2 (20 puntos) 
