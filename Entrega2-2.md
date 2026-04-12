@@ -48,6 +48,27 @@ Esta entrega corresponde al **Sprint 1** del PoC e incluye capacidades base de a
 
 ## Ejecución de pruebas  (10 puntos) 
 
+#### Evidencia pruebas App movil
+
+* [evidencia ejecución de pruebas.pdf](https://github.com/user-attachments/files/26649470/evidencia.ejecucion.de.pruebas.pdf)
+
+#### Evidencia pruebas App web clientes
+
+##### Pruebas Unitarias
+
+* **Gateway**
+<img width="962" height="717" alt="image" src="https://github.com/user-attachments/assets/73de0f64-75ff-4592-865c-f7b5b35c8381" />
+
+* **Pagos**
+<img width="1240" height="822" alt="image" src="https://github.com/user-attachments/assets/9b70e724-e27d-47ba-9359-536af57fc553" />
+
+* **reservas**
+<img width="1287" height="1014" alt="image" src="https://github.com/user-attachments/assets/14d3562b-f319-4c33-bc1d-237de5e7a472" />
+
+* **usuarios**
+<img width="868" height="761" alt="image" src="https://github.com/user-attachments/assets/bb0da3e8-757c-44c3-847c-476be4d0c335" />
+
+
 # Evidencias de cierre sprint (30 puntos) 
 
 ## Burndown chart (5 puntos) 
