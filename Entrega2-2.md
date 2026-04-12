@@ -73,7 +73,7 @@ Esta entrega corresponde al **Sprint 1** del PoC e incluye capacidades base de a
 
 |ID|Plataforma|Descripción|link|
 |--|--|--|--|
-|01|Movil|Login con usuario genera error|(ID)[https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/issues/131?reload=1]|
+|01|Movil|Login con usuario genera error|[ID](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/issues/131?reload=1)|
 
 # Evidencias de cierre sprint (30 puntos) 
 
