@@ -69,6 +69,12 @@ Esta entrega corresponde al **Sprint 1** del PoC e incluye capacidades base de a
 <img width="868" height="761" alt="image" src="https://github.com/user-attachments/assets/bb0da3e8-757c-44c3-847c-476be4d0c335" />
 
 
+##### Pruebas Manuales
+
+|ID|Plataforma|Descripción|link|
+|--|--|--|--|
+|01|Movil|Login con usuario genera error|(ID)[https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/issues/131?reload=1]|
+
 # Evidencias de cierre sprint (30 puntos) 
 
 ## Burndown chart (5 puntos) 
