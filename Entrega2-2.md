@@ -145,9 +145,10 @@ Se reportan los siguientes errores:
 
 ## Retrospectiva (5 puntos) 
 
-# Historias de usuario detalladas del Sprint 2 (20 puntos) 
+# Historias de usuario detalladas del Sprint 2
 
-## Detalle de las historias de usuario del Spint 2 (20 puntos) 
+## Detalle de las historias de usuario del Spint 2
+https://team13-final-project.atlassian.net/jira/software/projects/TFP/boards/1/backlog
 
 # Tablero del Proyecto (10 puntos) 
 
