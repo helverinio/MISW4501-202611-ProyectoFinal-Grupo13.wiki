@@ -80,6 +80,7 @@ Se reportan los siguientes errores:
 |ID|Plataforma|Descripción|link|
 |--|--|--|--|
 |01|Movil|Login con usuario genera error|[ID](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/issues/131?reload=1)|
+|02|Web|Email no llega|[ID](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/issues/137)|
 
 # Evidencias de cierre sprint (30 puntos) 
 
