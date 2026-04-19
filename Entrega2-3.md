@@ -1,6 +1,6 @@
 # Configuración del ambiente de trabajo DevOps
 
-### Parametrización de integración continua / despliegue continuo (10 puntos) 
+### Parametrización de integración continua / despliegue continuo
  *  [Estrategia CI/CD implementada](estrategiacicd)
 
 ### Sprint Backlog y asignación por integrante (10 puntos) 
