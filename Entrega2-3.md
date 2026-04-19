@@ -11,7 +11,7 @@
 * [Commits sobre rama feature/sprint2](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/tree/feature/sprint2)
 * [PR](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/pulls?q=is%3Apr+is%3Aclosed)
 
-### Flujo de trabajo y estrategia de versionamiento (10 puntos) 
+### Flujo de trabajo y estrategia de versionamiento
 
 #### Uso de GitFlow y Rama `feature/sprint2`
 
