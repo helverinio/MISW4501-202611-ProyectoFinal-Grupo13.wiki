@@ -65,7 +65,7 @@ En consecuencia, las métricas y gráficas de reporte correspondientes a la prim
 
 ### Velocity chart (5 puntos) 
 
-<img width="609" height="350" alt="image" src="https://github.com/user-attachments/assets/7698807d-6b96-4dd8-a04a-7d2a39511952" />
+<img width="967" height="568" alt="image" src="https://github.com/user-attachments/assets/7c714492-8de6-4a63-889c-8e0da09936f0" />
 
 ### Value chart (5 puntos) 
 
