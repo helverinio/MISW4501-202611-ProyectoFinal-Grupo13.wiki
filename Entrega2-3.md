@@ -13,6 +13,9 @@
 
 ### Flujo de trabajo y estrategia de versionamiento
 
+* [Flujo de trabajo](flujodetrabajo)
+* [Estrategia de versionamiento](estrategiaversionamiento)
+
 #### Uso de GitFlow y Rama `feature/sprint2`
 
 En el proyecto usamos **GitFlow** como estrategia base de trabajo. Esto significa que la rama `main` representa el código estable de producción y la rama `develop` concentra la integración continua del desarrollo.
