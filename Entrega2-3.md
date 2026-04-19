@@ -47,15 +47,9 @@
 
 Para las integraciones a develop y main, es necesario hacer review de un compañero, como politica implementada y oblicatoria dentro del PR. 
 
-Ejemplo [PR code review](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/pull/80)
-
-<img width="1360" height="399" alt="image" src="https://github.com/user-attachments/assets/ab0051b5-b338-42e6-974a-bf2fcb43e364" />
-
 ### Revisión automática de código (opcional) 
 
 Se utiliza Copilot en algunas ejecuciones de codigo para validar los cambios. Sin embargo no se adopto formalmente dado que tiene un consumo alto en tiempo de acciones sobre la plataforma que probablemente sobrepase la opcion free(1000 min).
-
-Ejemplo [PR with copilot](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/pull/103)
 
 # Evidencias de avance semanal (15 puntos) 
 
