@@ -1,4 +1,4 @@
-# Configuración del ambiente de trabajo DevOps (55 puntos) 
+# Configuración del ambiente de trabajo DevOps
 
 ### Parametrización de integración continua / despliegue continuo (10 puntos) 
  *  [Estrategia CI/CD implementada](estrategiacicd)
