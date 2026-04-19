@@ -85,7 +85,10 @@ Se reportan los siguientes errores:
 # Evidencias de cierre sprint (30 puntos) 
 
 ## Burndown chart (5 puntos) 
-<img  alt="image" src="https://github.com/user-attachments/assets/8c5643f6-9352-4409-a7f1-4ec6c3c5dc05" />
+
+Para el sprint 2 aun no se han cerrado HU, dado que no han cumplido todos los criterios de acptación. En general las que ya se desarrollaron, se debe validar el ASR.
+
+<img width="1442" height="737" alt="image" src="https://github.com/user-attachments/assets/1d60f064-ec79-433a-a24f-736eb82c1554" />
 
 ## Velocity chart (5 puntos) 
 <img alt="image" src="https://github.com/user-attachments/assets/ebb149ed-e12d-468e-957f-6041435b80ac" />
