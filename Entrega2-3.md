@@ -53,11 +53,7 @@ Se utiliza Copilot en algunas ejecuciones de codigo para validar los cambios. Si
 
 # Evidencias de avance semanal (15 puntos) 
 
-Dado que se ha completado la primera semana del sprint, con una duración total de dos semanas, se logró un avance significativo en el desarrollo de la mayoría de las funcionalidades planificadas. En particular, se evidencian progresos importantes en los módulos de autenticación (login), búsqueda y visualización de detalles.
-
-No obstante, ninguna de las funcionalidades ha sido considerada como finalizada bajo los criterios establecidos en la Definition of Done (DoD). Esto se debe a que, durante el proceso de despliegue en AWS, aún persisten inconvenientes en la correcta comunicación e integración entre los servicios, lo cual impide validar completamente el funcionamiento end-to-end del sistema. Actualmente, el equipo se encuentra trabajando en la resolución de estos problemas de despliegue e integración.
-
-En consecuencia, las métricas y gráficas de reporte correspondientes a la primera semana del sprint reflejan un avance en cero en términos de funcionalidades completadas, dado que ninguna cumple aún con los criterios definidos para su finalización.
+No se han cerrado HU, dado que no se han validado los ASR de las HU finalizadas(desarrollo).
 
 ### Burndown chart (5 puntos) 
 
