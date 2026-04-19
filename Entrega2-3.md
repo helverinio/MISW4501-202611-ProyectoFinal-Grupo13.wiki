@@ -101,7 +101,7 @@ En consecuencia, las métricas y gráficas de reporte correspondientes a la prim
 | 3 | HU-W-34 Calificar hotel | 1 |
 | **Total** |  | **100** |
 
-<img width="752" height="452" alt="image" src="https://github.com/user-attachments/assets/39dc4637-c22f-4827-805d-efd888268591" />
+<img width="896" height="543" alt="image" src="https://github.com/user-attachments/assets/21c19f42-7731-4847-a584-405fe9912400" />
 
 
 # Tablero del Proyecto (15 puntos) 
