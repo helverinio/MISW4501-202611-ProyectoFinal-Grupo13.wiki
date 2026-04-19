@@ -3,7 +3,7 @@
 ### Parametrización de integración continua / despliegue continuo
  *  [Estrategia CI/CD implementada](estrategiacicd)
 
-### Sprint Backlog y asignación por integrante (10 puntos) 
+### Sprint Backlog y asignación por integrante
 
 * [Board JIRA](https://team13-final-project.atlassian.net/jira/software/projects/TFP/boards/1/backlog)
 ### Commits / pullrequest (15 puntos) 
