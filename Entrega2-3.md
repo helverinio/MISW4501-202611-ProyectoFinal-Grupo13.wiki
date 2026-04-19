@@ -6,14 +6,14 @@
 ### Sprint Backlog y asignación por integrante
 
 * [Board JIRA](https://team13-final-project.atlassian.net/jira/software/projects/TFP/boards/1/backlog)
-### Commits / pullrequest (15 puntos) 
+### Commits / pullrequest
 
-* [Commits sobre rama feature/sprint1](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/commits/feature/srpint1/)
+* [Commits sobre rama feature/sprint2](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/tree/feature/sprint2)
 * [PR](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/pulls?q=is%3Apr+is%3Aclosed)
 
 ### Flujo de trabajo y estrategia de versionamiento (10 puntos) 
 
-#### Uso de GitFlow y Rama `feature/sprint1`
+#### Uso de GitFlow y Rama `feature/sprint2`
 
 En el proyecto usamos **GitFlow** como estrategia base de trabajo. Esto significa que la rama `main` representa el código estable de producción y la rama `develop` concentra la integración continua del desarrollo.
 
