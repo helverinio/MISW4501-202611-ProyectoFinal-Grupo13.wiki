@@ -61,7 +61,7 @@ En consecuencia, las métricas y gráficas de reporte correspondientes a la prim
 
 ### Burndown chart (5 puntos) 
 
-<img width="1435" height="707" alt="image" src="https://github.com/user-attachments/assets/e81f0213-a0b5-40be-bdc7-adc324fd07ff" />
+<img width="1442" height="737" alt="image" src="https://github.com/user-attachments/assets/7f268155-6cf2-43c2-b32d-8e1f0b0c69c4" />
 
 ### Velocity chart (5 puntos) 
 
