@@ -16,19 +16,32 @@
 * [Flujo de trabajo](flujodetrabajo)
 * [Estrategia de versionamiento](estrategiaversionamiento)
 
-### Ejecución de pruebas  (10 puntos) 
+### Ejecución de pruebas
 
-Para la semana 1, y de acuerdo con el plan de trabajo y la estrategia de pruebas definida, se llevó a cabo la implementación de pruebas unitarias sobre los diferentes microservicios que componen la solución.
+##### Pruebas Unitarias
 
-Si bien la estrategia de pruebas no contemplaba esta cobertura en todos los microservicios, el equipo adoptó como criterio de calidad mantener una cobertura mínima del 80% en todos los microservicios desarrollados.
+* **Ext Payments:**
 
-Este nivel de cobertura se ha garantizado de manera continua mediante la integración de procesos automatizados en los flujos de integración continua, particularmente a través de las acciones configuradas en GitHub, las cuales se ejecutan para cada microservicio y permiten validar tanto la correcta ejecución de las pruebas como el cumplimiento de los umbrales de cobertura establecidos.
+<img width="923" height="594" alt="image" src="https://github.com/user-attachments/assets/cde5105f-aa4b-4962-b382-3cd63dcd76bd" />
 
-La evidencia de esta ejecucion esta en las acciones de github en el paso **Run unit test with coverage** [actions](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/actions)
+* **Gateway**
 
-Ejemplo:
+<img width="1089" height="708" alt="image" src="https://github.com/user-attachments/assets/0146fcf1-3d10-4b6a-91d4-a8a63c0ec800" />
 
-<img width="893" height="766" alt="image" src="https://github.com/user-attachments/assets/bff45485-ac38-468b-b9dd-74ddca218d43" />
+* **Pagos**
+
+<img width="1295" height="831" alt="image" src="https://github.com/user-attachments/assets/a4d5db92-1e52-458d-affb-ec4f8b568886" />
+
+* **Reservas**
+
+<img width="1297" height="1005" alt="image" src="https://github.com/user-attachments/assets/f20b57c7-6bee-4864-bc3c-f987c6e29f86" />
+
+* **Usuarios**
+
+<img width="1287" height="873" alt="image" src="https://github.com/user-attachments/assets/7ca03fdc-3e5f-4f58-9fb2-89d32c89cdb9" />
+
+
+
 
 ### Peer review (opcional) 
 
