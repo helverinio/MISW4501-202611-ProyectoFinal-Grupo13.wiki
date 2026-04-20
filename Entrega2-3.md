@@ -110,5 +110,8 @@ No se han cerrado HU, dado que no se han validado los ASR de las HU finalizadas(
 
 
 ## Evidencias de avance desarrollo
+
+* VoiceThread: https://voicethread.com/myvoice/thread/33185308
+
 https://1drv.ms/v/c/0b08878d6f9562c5/IQCBp4oUTLsHTYyM-iBO1wUmATTDnmxpXQ4ewBnfouYtcos?e=cUvcEG
 
