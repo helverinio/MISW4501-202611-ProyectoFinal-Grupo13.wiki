@@ -24,14 +24,17 @@ Esta entrega corresponde al **Sprint 2** del PoC e incluye capacidades base de a
 **HU-W-20 – Integración con proveedor de pago**: Servicio de pagos independiente con tokenización, idempotencia, detección de fraude y soporte multi-proveedor. Cumplimiento PCI-DSS.
 **HU-W-11 – Consulta de Mis Reservas (web)**: Listado de reservas activas, canceladas e históricas con filtros por fecha, estado y hotel. Paginación y navegación al detalle.
 
-##### **App Móvil (HU-M)**
-* **HU-M-28 – Detalle y creación de reserva (móvil)**
-* **HU-M-27 – Visualización y gestión de reservas (móvil)**
+| Sprint | HU | ASR asociados |
+|---|---|---|
+| Sprint 2 | HU-W-20 - Integración con proveedor de pago - backend | ASR05 - Procesamiento agil de pagos; ASR15 - Cumplimiento PCI-DSS en pagos; ASR20 - Modificabilidad Nuevo Proveedor |
+| Sprint 2 | HU-W-20.2 / TFP-131 - Integración con proveedor de pagos - Front TravelHub | ASR05 - Procesamiento agil de pagos; ASR15 - Cumplimiento PCI-DSS en pagos |
+| Sprint 2 | HU-M-28 - Detalle y creación de reserva app móvil | ASR03 - Carga rápida detalle de hotel; ASR04 - Creación rápida de una reserva |
+| Sprint 2 | HU-M-27 - Visualización y gestión de reservas | ASR06 - Carga rapida del histórico de reservas |
+| Sprint 2 | HU-W-11 - Consulta de Mis Reservas web | ASR06 - Carga rapida del histórico de reservas |
+| Sprint 2 | HU-P-21 - Login y autenticación de administrador | ASR16 - Protección contra ataques comunes; ASR23 - Autenticación multifactor (MFA) para accesos |
+| Sprint 2 | HU-P-25 - Gestión de tarifa | ASR18 - Auditoría de cambios |
+| Sprint 2 | HU-P-22 - Dashboard de Reservas | Sin ASR directo específico en el backlog; aplican ASR globales de plataforma según implementación |
 
-##### **Portal Administrativo (HU-P)**
-* **HU-P-21 – Login y autenticación de administrador**
-* **HU-P-25 – Gestión de tarifas**
-* **HU-P-22 – Dashboard de Reservas**
 
 #### Notas de versionamiento
 - Esta release marca la versión de producto **v0.2.1** para Sprint 2.
@@ -44,7 +47,9 @@ Esta entrega corresponde al **Sprint 2** del PoC e incluye capacidades base de a
 - Estado: Entregado
 - Canales: Web, App Móvil y Portal Administradores
 
-<img width="477" height="98" alt="image" src="https://github.com/user-attachments/assets/2246c6e2-0acb-465e-831e-d7b54a64e07c" />
+<img width="421" height="71" alt="image" src="https://github.com/user-attachments/assets/e2050cc3-4d38-488e-b411-8dfdc2c9353b" />
+
+[Evidencias decumplimiento de ASR](cumplimiento-asr)
 
 ## Ejecución de pruebas  (10 puntos) 
 
