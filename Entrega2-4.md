@@ -20,10 +20,6 @@ Esta entrega corresponde al **Sprint 2** del PoC e incluye capacidades base de a
 
 #### Alcance funcional entregado
 
-##### **Portal Web (HU-W)**
-**HU-W-20 – Integración con proveedor de pago**: Servicio de pagos independiente con tokenización, idempotencia, detección de fraude y soporte multi-proveedor. Cumplimiento PCI-DSS.
-**HU-W-11 – Consulta de Mis Reservas (web)**: Listado de reservas activas, canceladas e históricas con filtros por fecha, estado y hotel. Paginación y navegación al detalle.
-
 | Sprint | HU | ASR asociados |
 |---|---|---|
 | Sprint 2 | HU-W-20 - Integración con proveedor de pago - backend | ASR05 - Procesamiento agil de pagos; ASR15 - Cumplimiento PCI-DSS en pagos; ASR20 - Modificabilidad Nuevo Proveedor |
@@ -50,7 +46,7 @@ Esta entrega corresponde al **Sprint 2** del PoC e incluye capacidades base de a
 <img width="421" height="71" alt="image" src="https://github.com/user-attachments/assets/e2050cc3-4d38-488e-b411-8dfdc2c9353b" />
 
 
-[Evidencias decumplimiento de ASR](cumplimiento-asr)
+[Evidencias de cumplimiento de ASR](cumplimiento-asr)
 
 ## Ejecución de pruebas  (10 puntos) 
 
