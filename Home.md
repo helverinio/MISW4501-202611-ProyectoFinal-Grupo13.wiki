@@ -25,3 +25,4 @@ Integrantes:
 - Entrega 1: [Entrega1](Entrega2-1)
 - Entrega 2: [Cierre sprint1](Entrega2-2)
 - Entrega 3: [Inicio sprint2](Entrega2-3)
+- Entrega 4: [Cierre sprint2](Entrega2-4)
