@@ -11,38 +11,38 @@
 
 ### Release Notes
 
-* Fecha de publicación: 2026-04-12
+* Fecha de publicación: 2026-04-26
 * Producto: TravelHub  
-* Versión global de producto: `v0.1.0`
+* Versión global de producto: `v0.2.1`
 
 #### Resumen
-Esta entrega corresponde al **Sprint 1** del PoC e incluye capacidades base de autenticación, búsqueda, detalle de propiedad, flujo de reserva y cancelación en Web, además de login y búsqueda en App Móvil.
+Esta entrega corresponde al **Sprint 2** del PoC e incluye capacidades base de autenticación, búsqueda, detalle de propiedad, flujo de reserva y cancelación en Web, además de login y búsqueda en App Móvil.
 
 #### Alcance funcional entregado
 
-###### Web
-1. **HU-W-18** - Visualización del detalle de la propiedad.
-2. **TFP-15.1 / HU-W-19** - Creación de reservas: carrito de reserva con hold temporal.
-3. **HU-W-32** - Login de usuario viajero.
-4. **HU-W-13** - Cancelación de una reserva web.
-5. **HU-W-19** - Creación de reservas.
-6. **HU-W-17** - Búsqueda avanzada de hospedaje.
-7. **TFP-15.2 / HU-W-19** - Creación de reservas: confirmación visual y por correo electrónico para la web.
+##### **Portal Web (HU-W)**
+**HU-W-20 – Integración con proveedor de pago**: Servicio de pagos independiente con tokenización, idempotencia, detección de fraude y soporte multi-proveedor. Cumplimiento PCI-DSS.
+**HU-W-11 – Consulta de Mis Reservas (web)**: Listado de reservas activas, canceladas e históricas con filtros por fecha, estado y hotel. Paginación y navegación al detalle.
 
-###### App Móvil
-1. **HU-M-34** - Login de usuario viajero desde la app.
-2. **HU-M-26** - Búsqueda de hospedaje desde la app.
+##### **App Móvil (HU-M)**
+* **HU-M-28 – Detalle y creación de reserva (móvil)**
+* **HU-M-27 – Visualización y gestión de reservas (móvil)**
+
+##### **Portal Administrativo (HU-P)**
+* **HU-P-21 – Login y autenticación de administrador**
+* **HU-P-25 – Gestión de tarifas**
+* **HU-P-22 – Dashboard de Reservas**
 
 #### Notas de versionamiento
-- Esta release marca la versión de producto **v0.1.0** para Sprint 1.
+- Esta release marca la versión de producto **v0.2.1** para Sprint 2.
 - Para este sprint, Web y Backend se reportan bajo la versión global del producto.
-- La App Móvil puede conservar versionado técnico propio, pero debe mapearse a esta release de producto.
 
-#### Trazabilidad de entrega (Sprint 1)
-- Sprint: 1
-- Versión producto: `v0.1.0`
+
+#### Trazabilidad de entrega (Sprint 2)
+- Sprint: 2
+- Versión producto: `v0.2.1`
 - Estado: Entregado
-- Canales: Web y App Móvil
+- Canales: Web, App Móvil y Portal Administradores
 
 <img width="477" height="98" alt="image" src="https://github.com/user-attachments/assets/2246c6e2-0acb-465e-831e-d7b54a64e07c" />
 
