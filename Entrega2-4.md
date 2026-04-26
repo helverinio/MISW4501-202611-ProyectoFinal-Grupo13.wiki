@@ -49,6 +49,7 @@ Esta entrega corresponde al **Sprint 2** del PoC e incluye capacidades base de a
 
 <img width="421" height="71" alt="image" src="https://github.com/user-attachments/assets/e2050cc3-4d38-488e-b411-8dfdc2c9353b" />
 
+
 [Evidencias decumplimiento de ASR](cumplimiento-asr)
 
 ## Ejecución de pruebas  (10 puntos) 
