@@ -131,7 +131,8 @@ Se reportan los siguientes errores:
 <img width="907" height="550" alt="image" src="https://github.com/user-attachments/assets/a8f6b8eb-ad71-40ce-a8d2-0755fbe320b9" />
 
 ## Releaseburndown chart (5 puntos) 
-<img alt="image" src="https://github.com/user-attachments/assets/9d79d5be-b6eb-4e30-9cd3-9fbb3d75b827" />
+<img width="1672" height="941" alt="Relase Burndown Chart" src="https://github.com/user-attachments/assets/775fb402-5d82-4f6e-8c56-6d38cafad2f5" />
+
 
 ## Codecoverage chart (5 puntos) 
 
