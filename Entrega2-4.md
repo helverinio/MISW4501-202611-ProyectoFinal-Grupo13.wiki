@@ -50,11 +50,13 @@ Esta entrega corresponde al **Sprint 2** del PoC e incluye capacidades base de a
 
 ## Ejecución de pruebas  (10 puntos) 
 
-#### Evidencia pruebas App movil
+### Evidencia pruebas App movil
 
-* [evidencia ejecución de pruebas.pdf](https://github.com/user-attachments/files/26649470/evidencia.ejecucion.de.pruebas.pdf)
 
-#### Evidencia pruebas App web clientes
+* [00 Links y reportes de pruebas.pdf](https://github.com/user-attachments/files/27108003/00.Links.y.reportes.de.pruebas.pdf)
+
+
+### Evidencia pruebas App web clientes
 
 ##### Pruebas Unitarias
 
