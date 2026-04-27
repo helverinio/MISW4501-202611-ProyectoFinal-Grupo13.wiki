@@ -94,7 +94,7 @@ Se reportan los siguientes errores:
 <img width="1422" height="669" alt="image" src="https://github.com/user-attachments/assets/d8553768-f94a-4d84-8bee-9e31fda853c4" />
 
 ## Velocity chart (5 puntos) 
-<img alt="image" src="https://github.com/user-attachments/assets/ebb149ed-e12d-468e-957f-6041435b80ac" />
+<img width="1452" height="766" alt="image" src="https://github.com/user-attachments/assets/0a9f1d2a-f5ab-422d-bc80-66f233d686e6" />
 
 ## Value chart (5 puntos) 
 | Sprint | Historia de Usuario | Business Value |
