@@ -73,7 +73,9 @@ Esta entrega corresponde al **Sprint 2** del PoC e incluye capacidades base de a
 
 ##### Pruebas E2E
 
-[TODO video Diego]
+
+https://github.com/user-attachments/assets/fc1e1195-c757-48b1-acd3-d2046a43128c
+
 
 
 ##### Pruebas Manuales
