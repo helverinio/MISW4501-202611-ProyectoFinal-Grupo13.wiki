@@ -480,15 +480,8 @@ Los valores p50/p95 del mismo benchmark fueron 698 ms / 759 ms.
 > petición), overhead de Python `requests` (socket setup, serialización),
 > scheduler delay del OS y jitter de red.
 
-### A.3 Por qué no se usó 100 ms ni 1 000 ms
 
-| Candidato | Descartado porque |
-|-----------|-------------------|
-| **100 ms** | El mínimo absoluto medido fue 635 ms. Un overhead de 100 ms habría hecho fallar los ASR incluso con latencia server-side ≈ 0 ms. Sería un umbral imposible desde Colombia. |
-| **1 000 ms** | Habría enmascarado degradaciones reales. Un endpoint que tardara 400 ms server-side habría sumado ~1 035 ms total y aún *pasaría* el umbral, ocultando un problema de performance. |
-| **635 ms** | Corresponde al **mínimo absoluto empírico** observado en 100 muestras reales contra producción. Es el valor más conservador que sigue siendo alcanzable sin errores. Se usó como floor para calcular los umbrales ajustados de cada ASR: `umbral_medido = umbral_server_side + 635 ms` (redondeado al siguiente múltiplo de 100 ms conveniente). |
-
-### A.4 Reproducibilidad
+### A.3 Reproducibilidad
 
 Para verificar el overhead en otra ejecución:
 
@@ -506,21 +499,6 @@ mínimo observado es consistentemente ≥ 0.600 s, el overhead de ~635 ms está
 correctamente justificado.
 
 ---
-
-## Apéndice B — Topología de producción (referencia)
-
-```
-Internet
-  └─ CloudFront (d1r8df79ch2otn.cloudfront.net)
-       ├─ WAF (OWASP rules + rate limiting)
-       └─ ALB Público (HTTPS :443)
-            └─ ECS gateway  (:5003 Fargate)
-                 ├─ ECS reservas  (:5000  — ALB interno)
-                 ├─ ECS pagos     (:5002  — ALB interno)
-                 ├─ ECS usuarios  (:5001  — ALB interno)
-                 └─ ECS ext-payments (:5004 — ALB interno)
-                      └─ Amazon MQ (ActiveMQ STOMP/SSL)
-```
 
 ## Apéndice C — Comandos útiles para verificación en producción
 
