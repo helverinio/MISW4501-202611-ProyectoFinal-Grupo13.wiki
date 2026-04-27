@@ -131,27 +131,27 @@ Se reportan los siguientes errores:
 <img width="907" height="550" alt="image" src="https://github.com/user-attachments/assets/a8f6b8eb-ad71-40ce-a8d2-0755fbe320b9" />
 
 ## Releaseburndown chart (5 puntos) 
-<img  alt="image" src="https://github.com/user-attachments/assets/8c5643f6-9352-4409-a7f1-4ec6c3c5dc05" />
+<img width="1672" height="941" alt="image" src="https://github.com/user-attachments/assets/9d79d5be-b6eb-4e30-9cd3-9fbb3d75b827" />
 
 ## Codecoverage chart (5 puntos) 
 
-| Microservicio | Tests (passed) | Cobertura total |
-|---|---:|---:|
-| usuarios | 54 | 94% |
-| reservas | 86 | 83% |
-| pagos | 22 | 82% |
-| ext-payments | 11 | 86% |
-| gateway | 156 | 83% |
+| Microservicio | Tests S1 | Tests S2 | Cobertura S1 | Cobertura S2 | Δ |
+|---|---:|---:|---:|---:|---:|
+| usuarios | 54 | 73 | 94% | 83% | -11 pp |
+| reservas | 86 | 111 | 83% | 83% | — |
+| pagos | 22 | 32 | 82% | 80% | -2 pp |
+| ext-payments | 11 | 11 | 86% | 86% | — |
+| gateway | 156 | 224 | 83% | 95% | +12 pp |
 
-**Total tests ejecutados:** 329
+**Total tests ejecutados:** 451 (+122 vs Sprint 1)
 
-**Cobertura agregada (ponderada por lineas):** 85%
+**Cobertura agregada (ponderada por lineas):** 86% (+1 pp vs Sprint 1)
 
-- Lineas totales medidas: 3295
-- Lineas cubiertas: 2791
-- Lineas no cubiertas: 504
+- Lineas totales medidas: 3 690 (+395 — código nuevo de Sprint 2)
+- Lineas cubiertas: 3 160
+- Lineas no cubiertas: 530
 
-<img width="913" height="649" alt="image" src="https://github.com/user-attachments/assets/84a4cbc3-e089-4c65-85ec-748c69e467b0" />
+<img width="863" height="613" alt="image" src="https://github.com/user-attachments/assets/649629cd-3d97-4a3c-a2db-f221ee576885" />
 
 ## Retrospectiva (5 puntos) 
 https://team13-final-project.atlassian.net/wiki/spaces/T/whiteboard/23101441
