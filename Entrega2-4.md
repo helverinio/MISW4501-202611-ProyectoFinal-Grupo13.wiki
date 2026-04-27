@@ -184,6 +184,6 @@ https://team13-final-project.atlassian.net/jira/software/projects/TFP/boards/1/b
 
 ### [App movil]
 
-* Archivo APK de la aplicación: [20260410_1_Travel_Hub.apk](https://1drv.ms/u/c/0b08878d6f9562c5/IQAIVb7a6MbFSrt0Pi68EFAWAQiRr6KSha7gum5tZj0o2VQ?e=awQbiS)
+* Archivo APK de la aplicación: [20260423_2_Travel_Hub_V_0_2_1.apk](https://1drv.ms/u/c/0b08878d6f9562c5/IQAIVb7a6MbFSrt0Pi68EFAWAQiRr6KSha7gum5tZj0o2VQ?e=awQbiS)
 * Username: [orlando@example.com](mailto:orlando@example.com)
 * Contraseña: password2
