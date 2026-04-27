@@ -52,8 +52,6 @@ Esta entrega corresponde al **Sprint 2** del PoC e incluye capacidades base de a
 
 ### Evidencia pruebas App movil
 
-[TODO video pruebas app]
-
 * [00 Links y reportes de pruebas.pdf](https://github.com/user-attachments/files/27108003/00.Links.y.reportes.de.pruebas.pdf)
 
 
@@ -75,7 +73,7 @@ Esta entrega corresponde al **Sprint 2** del PoC e incluye capacidades base de a
 
 ##### Pruebas E2E
 
-[TODO video Diegho]
+[TODO video Diego]
 
 
 ##### Pruebas Manuales
@@ -176,8 +174,14 @@ https://team13-final-project.atlassian.net/jira/software/projects/TFP/boards/1/b
 * Usuario: juan.perez@example.com
 * Password: SecurePassword123!
 
+### [Portal Admin]
+* [url del portal admin](https://d21pufplfuuvcd.cloudfront.net/login)
+* Usuario: helvertw@gmail.com
+* Password: Admin12345*
+* TOken: Desde la app unicamente
+
 ### [App movil]
 
-* Archivo APK de la aplicación: [20260410_1_Travel_Hub.apk](https://uniandes-my.sharepoint.com/:u:/g/personal/f_suarezb_uniandes_edu_co/IQCSbE0ulrsvRrLMZctLEZaPAY1E0SNy0kCR6hmdrTs01IQ?e=Iq1Mzb)
+* Archivo APK de la aplicación: [20260410_1_Travel_Hub.apk](https://1drv.ms/u/c/0b08878d6f9562c5/IQAIVb7a6MbFSrt0Pi68EFAWAQiRr6KSha7gum5tZj0o2VQ?e=awQbiS)
 * Username: [orlando@example.com](mailto:orlando@example.com)
 * Contraseña: password2
