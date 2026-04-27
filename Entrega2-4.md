@@ -157,9 +157,9 @@ Se reportan los siguientes errores:
 ## Retrospectiva (5 puntos) 
 https://team13-final-project.atlassian.net/wiki/spaces/T/whiteboard/28737732?atl_f=PAGETREE
 
-# Historias de usuario detalladas del Sprint 2
+# Historias de usuario detalladas del Sprint 3
 
-## Detalle de las historias de usuario del Spint 2
+## Detalle de las historias de usuario del Spint 3
 https://team13-final-project.atlassian.net/jira/software/projects/TFP/boards/1/backlog
 
 # Tablero del Proyecto (10 puntos) 
