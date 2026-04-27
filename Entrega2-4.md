@@ -128,8 +128,7 @@ Se reportan los siguientes errores:
 | 3 | HU-M-14 Cancelación de una reserva Móvil | 3 |
 | 3 | HU-W-34 Calificar hotel | 1 |
 | **Total** |  | **100** |
-
-<img width="900" height="541" alt="image" src="https://github.com/user-attachments/assets/c49bda91-78a1-46b4-bbf2-bd8a57b1f1a6" />
+<img width="907" height="550" alt="image" src="https://github.com/user-attachments/assets/a8f6b8eb-ad71-40ce-a8d2-0755fbe320b9" />
 
 ## Releaseburndown chart (5 puntos) 
 <img  alt="image" src="https://github.com/user-attachments/assets/8c5643f6-9352-4409-a7f1-4ec6c3c5dc05" />
