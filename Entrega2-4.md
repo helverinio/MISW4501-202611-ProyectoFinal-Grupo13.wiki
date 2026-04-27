@@ -154,7 +154,7 @@ Se reportan los siguientes errores:
 <img width="863" height="613" alt="image" src="https://github.com/user-attachments/assets/649629cd-3d97-4a3c-a2db-f221ee576885" />
 
 ## Retrospectiva (5 puntos) 
-https://team13-final-project.atlassian.net/wiki/spaces/T/whiteboard/23101441
+https://team13-final-project.atlassian.net/wiki/spaces/T/whiteboard/28737732?atl_f=PAGETREE
 
 # Historias de usuario detalladas del Sprint 2
 
