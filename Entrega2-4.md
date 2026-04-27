@@ -52,6 +52,7 @@ Esta entrega corresponde al **Sprint 2** del PoC e incluye capacidades base de a
 
 ### Evidencia pruebas App movil
 
+[TODO video pruebas app]
 
 * [00 Links y reportes de pruebas.pdf](https://github.com/user-attachments/files/27108003/00.Links.y.reportes.de.pruebas.pdf)
 
@@ -61,38 +62,36 @@ Esta entrega corresponde al **Sprint 2** del PoC e incluye capacidades base de a
 ##### Pruebas Unitarias
 
 * **Gateway**
-<img width="962" height="717" alt="image" src="https://github.com/user-attachments/assets/73de0f64-75ff-4592-865c-f7b5b35c8381" />
+<img width="1252" height="792" alt="image" src="https://github.com/user-attachments/assets/b1f8d050-c6a8-43a1-a94f-ab679e636705" />
 
 * **Pagos**
-<img width="1240" height="822" alt="image" src="https://github.com/user-attachments/assets/9b70e724-e27d-47ba-9359-536af57fc553" />
+<img width="1282" height="827" alt="image" src="https://github.com/user-attachments/assets/9e0a06df-de33-4be5-a7ba-d107d739cac8" />
 
 * **reservas**
-<img width="1287" height="1014" alt="image" src="https://github.com/user-attachments/assets/14d3562b-f319-4c33-bc1d-237de5e7a472" />
+<img width="1310" height="1002" alt="image" src="https://github.com/user-attachments/assets/ac07cd98-beb4-482c-ad33-b3c94139389d" />
 
 * **usuarios**
-<img width="868" height="761" alt="image" src="https://github.com/user-attachments/assets/bb0da3e8-757c-44c3-847c-476be4d0c335" />
+<img width="1234" height="859" alt="image" src="https://github.com/user-attachments/assets/ac0e8ba5-fce9-4d68-9ef5-e65ab4af28c0" />
 
 ##### Pruebas E2E
 
-https://github.com/user-attachments/assets/851e06ef-c8a9-4663-84b7-060acf0e45cb
+[TODO video Diegho]
 
 
 ##### Pruebas Manuales
 
 Se reportan los siguientes errores:
 
-|ID|Plataforma|Descripción|link|
-|--|--|--|--|
-|01|Movil|Login con usuario genera error|[ID](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/issues/131?reload=1)|
-|02|Web|Email no llega|[ID](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/issues/137)|
+|ID|Plataforma|Descripción|link|Estado|
+|--|--|--|--|--|
+|01|Movil|Login con usuario genera error|[ID](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/issues/131?reload=1)|Cerrado|
+|02|Web|Email no llega|[ID](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/issues/137)|Cerrado|
 
 # Evidencias de cierre sprint (30 puntos) 
 
 ## Burndown chart (5 puntos) 
 
-Para el sprint 2 aun no se han cerrado HU, dado que no han cumplido todos los criterios de acptación. En general las que ya se desarrollaron, se debe validar el ASR.
-
-<img width="1442" height="737" alt="image" src="https://github.com/user-attachments/assets/1d60f064-ec79-433a-a24f-736eb82c1554" />
+<img width="1422" height="669" alt="image" src="https://github.com/user-attachments/assets/d8553768-f94a-4d84-8bee-9e31fda853c4" />
 
 ## Velocity chart (5 puntos) 
 <img alt="image" src="https://github.com/user-attachments/assets/ebb149ed-e12d-468e-957f-6041435b80ac" />
