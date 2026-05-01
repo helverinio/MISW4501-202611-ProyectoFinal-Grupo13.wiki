@@ -17,18 +17,15 @@
 * [Flujo de trabajo](flujodetrabajo)
 * [Estrategia de versionamiento](estrategiaversionamiento)
 
-### Release Notes
-
-* Fecha de publicación: 2026-04-26
-* Producto: TravelHub  
-* Versión global de producto: `v0.2.1`
-
-# Tablero del Proyecto (10 puntos) 
+# Tablero del Proyecto 
 
 [JIRA](https://team13-final-project.atlassian.net/jira/software/projects/TFP/boards/1/backlog)
 
 [GITHUB](https://github.com/users/helverinio/projects/2)
 
-# Video con evidencias incluido funcionalidad (15 puntos) 
+# Video con evidencias incluido funcionalidad  
 
 [video voice thread](https://voicethread.com/myvoice/thread/33216339/188864672)
+
+https://github.com/user-attachments/assets/7b62994a-e8ce-4cb2-92ab-55a3c3adee83
+
