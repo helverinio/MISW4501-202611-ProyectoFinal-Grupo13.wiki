@@ -32,20 +32,3 @@
 # Video con evidencias incluido funcionalidad (15 puntos) 
 
 [video voice thread](https://voicethread.com/myvoice/thread/33216339/188864672)
-
-### [Portal Web]
-* [url del portal web](https://d3hkc7ho8q0zd0.cloudfront.net/)
-* Usuario: juan.perez@example.com
-* Password: SecurePassword123!
-
-### [Portal Admin]
-* [url del portal admin](https://d21pufplfuuvcd.cloudfront.net/login)
-* Usuario: helvertw@gmail.com
-* Password: Admin12345*
-* TOken: Desde la app unicamente
-
-### [App movil]
-
-* Archivo APK de la aplicación: [20260423_2_Travel_Hub_V_0_2_1.apk](https://1drv.ms/u/c/0b08878d6f9562c5/IQAIVb7a6MbFSrt0Pi68EFAWAQiRr6KSha7gum5tZj0o2VQ?e=awQbiS)
-* Username: [orlando0422@example.com](mailto:orlando0422@example.com)
-* Contraseña: password2
