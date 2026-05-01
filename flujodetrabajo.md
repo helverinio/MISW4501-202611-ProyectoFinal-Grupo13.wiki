@@ -14,7 +14,7 @@ Para el **Sprint 3** definimos una rama adicional llamada `feature/sprint3`. Est
 ##### Flujo aplicado en el proyecto
 
 1. Cada cambio se desarrolla en ramas de trabajo derivadas del flujo GitFlow.
-2. Los cambios que pertenecen a la entrega del Sprint 2 se integran primero en `feature/sprint2`.
+2. Los cambios que pertenecen a la entrega del Sprint 3 se integran primero en `feature/sprint3`.
 3. Sobre `feature/sprint3` se ejecutan las validaciones necesarias de CI para comprobar estabilidad.
 4. Una vez validada la entrega, los cambios se integran en `develop` para continuar el ciclo normal del proyecto.
 
