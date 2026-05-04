@@ -17,6 +17,20 @@
 * [Flujo de trabajo](flujodetrabajo)
 * [Estrategia de versionamiento](estrategiaversionamiento)
 
+# Evidencias de avance semanal (15 puntos) 
+
+## Burndown chart (5 puntos) 
+
+<img width="915" height="705" alt="image" src="https://github.com/user-attachments/assets/aefaa35c-a461-427e-ad81-7c2dee745adc" />
+
+## Velocity chart (5 puntos) 
+
+<img width="623" height="365" alt="image" src="https://github.com/user-attachments/assets/fa3cce9f-8376-4bf3-a198-ef8b9cebe7b4" />
+
+## Value chart (5 puntos) 
+<img width="570" height="347" alt="image" src="https://github.com/user-attachments/assets/37ed683b-7bf0-4967-be4f-2a9eace4f415" />
+
+
 # Tablero del Proyecto 
 
 [JIRA](https://team13-final-project.atlassian.net/jira/software/projects/TFP/boards/1/backlog)
@@ -25,7 +39,7 @@
 
 # Video con evidencias incluido funcionalidad  
 
-[video voice thread](https://voicethread.com/myvoice/thread/33272204/189170867)
+[video voice thread](https://voicethread.com/myvoice/thread/33216339/188864672)
 
 https://github.com/user-attachments/assets/7b62994a-e8ce-4cb2-92ab-55a3c3adee83
 
