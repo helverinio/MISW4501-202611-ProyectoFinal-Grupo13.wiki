@@ -39,7 +39,7 @@
 
 # Video con evidencias incluido funcionalidad  
 
-[video voice thread](https://voicethread.com/myvoice/thread/33216339/188864672)
+[video voice thread](https://voicethread.com/myvoice/thread/33272381)
 
 https://github.com/user-attachments/assets/7b62994a-e8ce-4cb2-92ab-55a3c3adee83
 
