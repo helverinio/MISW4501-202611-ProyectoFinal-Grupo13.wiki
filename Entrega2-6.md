@@ -1,1 +1,46 @@
-TEST
+# Evidencias de avance DevOps
+
+### Commits / pullrequest
+* [Commits sobre rama main](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/commits/main)
+* [PR](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/pulls?q=is%3Apr+is%3Aclosed)
+
+### Sprint Backlog y asignación por integrante
+
+* [Board JIRA](https://team13-final-project.atlassian.net/jira/software/projects/TFP/boards/1/backlog)
+### Commits / pullrequest
+
+* [Commits sobre rama feature/sprint3](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/tree/feature/sprint3)
+* [PR](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/pulls?q=is%3Apr+is%3Aclosed)
+
+### Flujo de trabajo y estrategia de versionamiento
+
+* [Flujo de trabajo](flujodetrabajo)
+* [Estrategia de versionamiento](estrategiaversionamiento)
+
+# Evidencias de avance semanal (15 puntos) 
+
+## Burndown chart (5 puntos) 
+
+TBD
+
+## Velocity chart (5 puntos) 
+
+TBD
+
+## Value chart (5 puntos) 
+TBD
+
+
+# Tablero del Proyecto 
+
+[JIRA](https://team13-final-project.atlassian.net/jira/software/projects/TFP/boards/1/backlog)
+
+[GITHUB](https://github.com/users/helverinio/projects/2)
+
+# Video con evidencias incluido funcionalidad  
+
+[TBD - video voice thread - TBD]()
+
+https://github.com/user-attachments/assets/8f90423c-f460-4c75-9cd4-d145c231d6fc
+
+
