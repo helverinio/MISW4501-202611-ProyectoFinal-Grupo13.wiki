@@ -27,3 +27,4 @@ Integrantes:
 - Entrega 3: [Inicio sprint2](Entrega2-3)
 - Entrega 4: [Cierre sprint2](Entrega2-4)
 - Entrega 5: [Inicio sprint3](Entrega2-5)
+- Entrega 6: [Semana 2, sprint3](Entrega2-6)
