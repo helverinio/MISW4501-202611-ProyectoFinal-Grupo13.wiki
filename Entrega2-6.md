@@ -44,4 +44,10 @@
 
 https://github.com/user-attachments/assets/8f90423c-f460-4c75-9cd4-d145c231d6fc
 
+## Evidencia de pruebas e2e app movil
+
+https://github.com/user-attachments/assets/2425e266-ac8a-4d6c-bd1a-ad840c18f433
+
+
+
 
