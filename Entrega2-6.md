@@ -38,6 +38,12 @@
 
 [GITHUB](https://github.com/users/helverinio/projects/2)
 
+# Ejecución de pruebas
+## Evidencia pruebas App movil
+* [00 Links y reportes de pruebas app movil.pdf](https://github.com/user-attachments/files/27562186/00.Links.y.reportes.de.pruebas.app.movil.pdf)
+
+
+
 # Video con evidencias incluido funcionalidad  
 
 [TBD - video voice thread - TBD]()
