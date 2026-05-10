@@ -28,7 +28,8 @@
 <img alt="image" src="https://github.com/user-attachments/assets/9c099d7a-81e3-44aa-b433-c6a846b22c5e" />
 
 ## Value chart (5 puntos) 
-TBD
+
+<img alt="image" src="https://github.com/user-attachments/assets/9faedc65-3586-4ae7-91a0-331783f9ccf8" />
 
 
 # Tablero del Proyecto 
