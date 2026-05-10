@@ -52,7 +52,16 @@ https://github.com/user-attachments/assets/2425e266-ac8a-4d6c-bd1a-ad840c18f433
 
 # Video voicethread
 
+### [Portal Web]
+* [url del portal web](https://d3hkc7ho8q0zd0.cloudfront.net/)
+* Usuario: juan.perez@example.com
+* Password: SecurePassword123!
 
+### [Portal Admin]
+* [url del portal admin](https://d21pufplfuuvcd.cloudfront.net/login)
+* Usuario: helvertw@gmail.com
+* Password: Admin12345*
+* TOken: Desde la app unicamente
 
 
 
