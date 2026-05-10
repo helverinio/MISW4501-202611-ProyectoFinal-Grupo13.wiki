@@ -17,6 +17,17 @@
 * [Flujo de trabajo](flujodetrabajo)
 * [Estrategia de versionamiento](estrategiaversionamiento)
 
+### Ejecución de pruebas
+
+#### Evidencia pruebas App movil
+
+* [00 Links y reportes de pruebas app movil.pdf](https://github.com/user-attachments/files/27562186/00.Links.y.reportes.de.pruebas.app.movil.pdf)
+
+##### Evidencia de pruebas e2e app movil
+
+https://github.com/user-attachments/assets/2425e266-ac8a-4d6c-bd1a-ad840c18f433
+
+
 # Evidencias de avance semanal (15 puntos) 
 
 ## Burndown chart (5 puntos) 
@@ -38,21 +49,9 @@
 
 [GITHUB](https://github.com/users/helverinio/projects/2)
 
-# Ejecución de pruebas
-## Evidencia pruebas App movil
-* [00 Links y reportes de pruebas app movil.pdf](https://github.com/user-attachments/files/27562186/00.Links.y.reportes.de.pruebas.app.movil.pdf)
 
+# Video voicethread
 
-
-# Video con evidencias incluido funcionalidad  
-
-[TBD - video voice thread - TBD]()
-
-https://github.com/user-attachments/assets/8f90423c-f460-4c75-9cd4-d145c231d6fc
-
-## Evidencia de pruebas e2e app movil
-
-https://github.com/user-attachments/assets/2425e266-ac8a-4d6c-bd1a-ad840c18f433
 
 
 
