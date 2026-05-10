@@ -27,6 +27,27 @@
 
 https://github.com/user-attachments/assets/2425e266-ac8a-4d6c-bd1a-ad840c18f433
 
+#### Evidencia pruebas Unitarias
+
+* **ext-payments**
+
+<img alt="image" src="https://github.com/user-attachments/assets/9cc9314b-9d12-49e5-be13-90dcabcbb4d8" />
+
+* **Gateway**
+
+<img alt="image" src="https://github.com/user-attachments/assets/39435ec0-df5a-405f-a5f5-929742259431" />
+
+* **Pagos**
+
+<img alt="image" src="https://github.com/user-attachments/assets/446bc38a-f218-49fd-b276-267fd8edd5ce" />
+
+* **Reservas**
+
+<img alt="image" src="https://github.com/user-attachments/assets/96b35204-26d0-4c44-99f0-91046d160d75" />
+
+* **Usuarios**
+
+<img alt="image" src="https://github.com/user-attachments/assets/91547aa0-907b-4b54-b0ae-91f930b4c68a" />
 
 # Evidencias de avance semanal (15 puntos) 
 
