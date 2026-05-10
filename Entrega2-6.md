@@ -21,7 +21,7 @@
 
 ## Burndown chart (5 puntos) 
 
-<img width="1414" height="715" alt="image" src="https://github.com/user-attachments/assets/33d9f705-140c-4605-8054-d6fe4bfcaecb" />
+<img alt="image" src="https://github.com/user-attachments/assets/33d9f705-140c-4605-8054-d6fe4bfcaecb" />
 
 ## Velocity chart (5 puntos) 
 
