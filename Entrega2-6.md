@@ -27,6 +27,13 @@
 
 https://github.com/user-attachments/assets/2425e266-ac8a-4d6c-bd1a-ad840c18f433
 
+##### Evidencia de pruebas e2e web-client
+
+
+https://github.com/user-attachments/assets/d57a3657-15d8-4fc1-ace1-f65968ea16c7
+
+
+
 #### Evidencia pruebas Unitarias
 
 * **ext-payments**
