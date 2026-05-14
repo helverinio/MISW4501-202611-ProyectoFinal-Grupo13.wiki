@@ -21,17 +21,20 @@
 
 #### Evidencia pruebas App movil
 
-* [00 Links y reportes de pruebas app movil.pdf](https://github.com/user-attachments/files/27562186/00.Links.y.reportes.de.pruebas.app.movil.pdf)
+* [00 Links y reportes de pruebas.pdf](https://github.com/user-attachments/files/27738203/00.Links.y.reportes.de.pruebas.pdf)
 
 ##### Evidencia de pruebas e2e app movil
 
-https://github.com/user-attachments/assets/2425e266-ac8a-4d6c-bd1a-ad840c18f433
+https://github.com/user-attachments/assets/f593431e-1003-4650-afd1-54675a6e642a
+
 
 ##### Evidencia de pruebas e2e web-client
 
-
 https://github.com/user-attachments/assets/d57a3657-15d8-4fc1-ace1-f65968ea16c7
 
+##### App movil instalada en dispositivo con funcionalida desarrollada en sprint
+
+https://github.com/user-attachments/assets/b5dfffb9-1c84-4312-a0df-8f3bb66b73c1
 
 
 #### Evidencia pruebas Unitarias
