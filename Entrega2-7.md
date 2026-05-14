@@ -27,14 +27,13 @@
 
 https://github.com/user-attachments/assets/f593431e-1003-4650-afd1-54675a6e642a
 
+##### App movil instalada en dispositivo con funcionalida desarrollada en sprint
+
+https://github.com/user-attachments/assets/b5dfffb9-1c84-4312-a0df-8f3bb66b73c1
 
 ##### Evidencia de pruebas e2e web-client
 
 https://github.com/user-attachments/assets/d57a3657-15d8-4fc1-ace1-f65968ea16c7
-
-##### App movil instalada en dispositivo con funcionalida desarrollada en sprint
-
-https://github.com/user-attachments/assets/b5dfffb9-1c84-4312-a0df-8f3bb66b73c1
 
 
 #### Evidencia pruebas Unitarias
