@@ -96,5 +96,11 @@ https://voicethread.com/myvoice/thread/33298458
 * Password: Admin12345*
 * TOken: Desde la app unicamente
 
+### [App movil]
+
+* Archivo APK de la aplicación: [20260515_1_Travel_Hub_V_0_3_1](https://uniandes-my.sharepoint.com/:u:/g/personal/f_suarezb_uniandes_edu_co/IQBhJCrUqyz4Q4an5VpcpsGSAY5uC8tFQ4yfzQlY7roKLT4?e=eYGfw8)
+* Username: [orlando0422@example.com](mailto:orlando0422@example.com)
+* Contraseña: password2
+
 
 
