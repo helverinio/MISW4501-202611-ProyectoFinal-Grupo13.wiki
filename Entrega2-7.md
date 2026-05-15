@@ -21,7 +21,8 @@
 
 #### Evidencia pruebas App movil
 
-* [00 Links y reportes de pruebas.pdf](https://github.com/user-attachments/files/27738203/00.Links.y.reportes.de.pruebas.pdf)
+* [00 Links y reportes de pruebas.pdf](https://github.com/user-attachments/files/27822833/00.Links.y.reportes.de.pruebas.pdf)
+
 
 ##### Evidencia de pruebas e2e app movil
 
