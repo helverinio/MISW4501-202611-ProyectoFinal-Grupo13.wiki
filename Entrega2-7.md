@@ -75,8 +75,19 @@ https://github.com/user-attachments/assets/d57a3657-15d8-4fc1-ace1-f65968ea16c7
 
 ## Value chart (5 puntos) 
 
-<img alt="image" src="https://github.com/user-attachments/assets/9faedc65-3586-4ae7-91a0-331783f9ccf8" />
+<img width="569" height="349" alt="image" src="https://github.com/user-attachments/assets/907a4c3b-46bb-49fa-8bb0-8a724c36bc03" />
 
+## Release burndown chart (TODO)
+
+## Code coverage chart (TODO) 
+
+## Retrospectiva (TODO)
+
+# Documentación del producto final(20 puntos) 
+
+ ## Documentación técnica del producto (10 puntos) 
+
+ ## Instructivo de usuario para el uso del producto (10 puntos) 
 
 # Tablero del Proyecto 
 
@@ -85,9 +96,15 @@ https://github.com/user-attachments/assets/d57a3657-15d8-4fc1-ace1-f65968ea16c7
 [GITHUB](https://github.com/users/helverinio/projects/2)
 
 
-# Video voicethread
+# Video con evidencias incluido funcionalidad
 
 https://voicethread.com/myvoice/thread/33298458
+
+## App movil instalada en dispositivo con funcionalida desarrollada en sprint
+
+https://github.com/user-attachments/assets/b5dfffb9-1c84-4312-a0df-8f3bb66b73c1
+
+# Acceso a producción
 
 ### [Portal Web]
 * [url del portal web](https://d3hkc7ho8q0zd0.cloudfront.net/)
@@ -106,7 +123,5 @@ https://voicethread.com/myvoice/thread/33298458
 * Username: [orlando0422@example.com](mailto:orlando0422@example.com)
 * Contraseña: password2
 
-##### App movil instalada en dispositivo con funcionalida desarrollada en sprint
 
-https://github.com/user-attachments/assets/b5dfffb9-1c84-4312-a0df-8f3bb66b73c1
 
