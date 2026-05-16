@@ -43,19 +43,19 @@ https://github.com/user-attachments/assets/d57a3657-15d8-4fc1-ace1-f65968ea16c7
 
 * **ext-payments**
 
-<img alt="image" src="https://github.com/user-attachments/assets/9cc9314b-9d12-49e5-be13-90dcabcbb4d8" />
+<img  alt="image" src="https://github.com/user-attachments/assets/f446afc7-d4bf-418b-8399-54fb895a6702" />
 
 * **Gateway**
 
-<img alt="image" src="https://github.com/user-attachments/assets/39435ec0-df5a-405f-a5f5-929742259431" />
+<img alt="image" src="https://github.com/user-attachments/assets/2b3f8bf6-b250-4d39-aa01-624665d3fc82" />
 
 * **Pagos**
 
-<img alt="image" src="https://github.com/user-attachments/assets/446bc38a-f218-49fd-b276-267fd8edd5ce" />
+<img width="1255" height="833" alt="image" src="https://github.com/user-attachments/assets/d0706e8d-c41d-4897-8930-98e9ea92d61f" />
 
 * **Reservas**
 
-<img alt="image" src="https://github.com/user-attachments/assets/96b35204-26d0-4c44-99f0-91046d160d75" />
+<img alt="image" src="https://github.com/user-attachments/assets/f69aa24e-ed69-4779-a698-a9f1c85f462a" />
 
 * **Usuarios**
 
