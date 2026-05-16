@@ -91,7 +91,7 @@ Se reportan los siguientes errores:
 
 ## Burndown chart (5 puntos) 
 
-<img width="1422" height="669" alt="image" src="https://github.com/user-attachments/assets/d8553768-f94a-4d84-8bee-9e31fda853c4" />
+<img width="1407" height="577" alt="image" src="https://github.com/user-attachments/assets/b1a14a2a-a281-4b1c-9319-304391274e5a" />
 
 ## Velocity chart (5 puntos) 
 <img width="1452" height="766" alt="image" src="https://github.com/user-attachments/assets/0a9f1d2a-f5ab-422d-bc80-66f233d686e6" />
