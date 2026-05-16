@@ -35,9 +35,6 @@
 
 https://github.com/user-attachments/assets/f593431e-1003-4650-afd1-54675a6e642a
 
-##### App movil instalada en dispositivo con funcionalida desarrollada en sprint
-
-https://github.com/user-attachments/assets/b5dfffb9-1c84-4312-a0df-8f3bb66b73c1
 
 ##### Evidencia de pruebas e2e web-client
 
@@ -109,5 +106,7 @@ https://voicethread.com/myvoice/thread/33298458
 * Username: [orlando0422@example.com](mailto:orlando0422@example.com)
 * Contraseña: password2
 
+##### App movil instalada en dispositivo con funcionalida desarrollada en sprint
 
+https://github.com/user-attachments/assets/b5dfffb9-1c84-4312-a0df-8f3bb66b73c1
 
