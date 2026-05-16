@@ -4,6 +4,11 @@
 * [Commits sobre rama main](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/commits/main)
 * [PR](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/pulls?q=is%3Apr+is%3Aclosed)
 
+### Flujo de trabajo y estrategia de versionamiento
+
+* [Flujo de trabajo](flujodetrabajo)
+* [Estrategia de versionamiento](estrategiaversionamiento)
+
 ### Sprint Backlog y asignación por integrante
 
 * [Board JIRA](https://team13-final-project.atlassian.net/jira/software/projects/TFP/boards/1/backlog)
@@ -12,10 +17,7 @@
 * [Commits sobre rama feature/sprint3](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/tree/feature/sprint3)
 * [PR](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/pulls?q=is%3Apr+is%3Aclosed)
 
-### Flujo de trabajo y estrategia de versionamiento
 
-* [Flujo de trabajo](flujodetrabajo)
-* [Estrategia de versionamiento](estrategiaversionamiento)
 
 ### Ejecución de pruebas
 
