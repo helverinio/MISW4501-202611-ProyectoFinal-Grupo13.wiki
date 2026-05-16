@@ -22,8 +22,6 @@
 
 * [Board JIRA](https://team13-final-project.atlassian.net/jira/software/projects/TFP/boards/1/backlog)
 
-
-
 ### Ejecución de pruebas
 
 #### Evidencia pruebas App movil
@@ -41,7 +39,7 @@ https://github.com/user-attachments/assets/f593431e-1003-4650-afd1-54675a6e642a
 https://github.com/user-attachments/assets/d57a3657-15d8-4fc1-ace1-f65968ea16c7
 
 
-#### Evidencia pruebas Unitarias
+#### Evidencia pruebas Unitarias 
 
 * **ext-payments**
 
@@ -62,6 +60,16 @@ https://github.com/user-attachments/assets/d57a3657-15d8-4fc1-ace1-f65968ea16c7
 * **Usuarios**
 
 <img alt="image" src="https://github.com/user-attachments/assets/91547aa0-907b-4b54-b0ae-91f930b4c68a" />
+
+#### Evidencia Cumplimiento ASR(TODO)
+
+* [ASR Sprint 1](asr_sprint1)
+* [ASR Sprint 2](asr_sprint2)
+* [ASR Sprint 3](asr_sprint3)
+
+#### Pruebas de carga
+
+[Evidencia pruebas de carga](pruebas de carga)
 
 # Evidencias de avance semanal (15 puntos) 
 
