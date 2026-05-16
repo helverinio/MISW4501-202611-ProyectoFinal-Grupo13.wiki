@@ -71,7 +71,7 @@ https://github.com/user-attachments/assets/d57a3657-15d8-4fc1-ace1-f65968ea16c7
 
 ## Velocity chart (5 puntos) 
 
-<img alt="image" src="https://github.com/user-attachments/assets/9c099d7a-81e3-44aa-b433-c6a846b22c5e" />
+<img alt="image" src="https://github.com/user-attachments/assets/3b153797-7138-4153-b09c-9d9d68128ed5" />
 
 ## Value chart (5 puntos) 
 
