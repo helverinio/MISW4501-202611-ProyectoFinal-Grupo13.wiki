@@ -350,9 +350,9 @@ tarea está lista, la prueba prácticamente terminó.
 
 ## 10. Archivos de evidencia
 
-[Carpeta con scripts para ejecución de la prueba](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/tree/main/tests/pruebas_carga)
-[carga 1](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/blob/main/tests/pruebas_carga/resultados_asr08_20260515_220303.csv)
-[carga 2](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/blob/main/tests/pruebas_carga/resultados_asr08_redis_20260515_222613.csv)
+* [Carpeta con scripts para ejecución de la prueba](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/tree/main/tests/pruebas_carga)
+* [carga 1](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/blob/main/tests/pruebas_carga/resultados_asr08_20260515_220303.csv)
+* [carga 2](https://github.com/helverinio/MISW4501-202611-ProyectoFinal-Grupo13/blob/main/tests/pruebas_carga/resultados_asr08_redis_20260515_222613.csv)
 ---
 
 *Generado: 2026-05-15 — TravelHub Grupo 13 — MISW4501-202611 — Sprint 3*
