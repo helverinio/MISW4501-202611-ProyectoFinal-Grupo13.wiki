@@ -61,13 +61,13 @@ https://github.com/user-attachments/assets/d57a3657-15d8-4fc1-ace1-f65968ea16c7
 
 <img alt="image" src="https://github.com/user-attachments/assets/cf9cddf7-a1a9-45e0-9a61-f1bb7a148270" />
 
-#### Evidencia Cumplimiento ASR(TODO)
+#### Evidencia Cumplimiento ASR
 
 * [ASR Sprint 1](asr_sprint1)
 * [ASR Sprint 2](asr_sprint2)
 * [ASR Sprint 3](asr_sprint3)
 
-#### Pruebas de carga(TODO)
+#### Pruebas de carga
 
 [Evidencia pruebas de carga](pruebas_carga)
 
