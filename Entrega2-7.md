@@ -59,7 +59,7 @@ https://github.com/user-attachments/assets/d57a3657-15d8-4fc1-ace1-f65968ea16c7
 
 * **Usuarios**
 
-<img alt="image" src="https://github.com/user-attachments/assets/91547aa0-907b-4b54-b0ae-91f930b4c68a" />
+<img alt="image" src="https://github.com/user-attachments/assets/cf9cddf7-a1a9-45e0-9a61-f1bb7a148270" />
 
 #### Evidencia Cumplimiento ASR(TODO)
 
