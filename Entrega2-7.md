@@ -69,7 +69,7 @@ https://github.com/user-attachments/assets/d57a3657-15d8-4fc1-ace1-f65968ea16c7
 
 #### Pruebas de carga
 
-[Evidencia pruebas de carga](pruebas de carga)
+[Evidencia pruebas de carga](pruebas_carga)
 
 # Evidencias de avance semanal (15 puntos) 
 
