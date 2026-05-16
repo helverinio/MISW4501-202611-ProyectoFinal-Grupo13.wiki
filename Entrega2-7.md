@@ -87,7 +87,10 @@ https://github.com/user-attachments/assets/d57a3657-15d8-4fc1-ace1-f65968ea16c7
 
 ## Release burndown chart (TODO)
 
-## Code coverage chart (TODO) 
+## Code coverage chart
+
+<img alt="image" src="https://github.com/user-attachments/assets/984e4c65-a667-44e6-94fd-0304cf0bb77f" />
+
 
 ## Retrospectiva (TODO)
 
