@@ -34,7 +34,7 @@
 https://github.com/user-attachments/assets/f593431e-1003-4650-afd1-54675a6e642a
 
 
-##### Evidencia de pruebas e2e web-client
+##### Evidencia de pruebas e2e web-client(TODO)
 
 https://github.com/user-attachments/assets/d57a3657-15d8-4fc1-ace1-f65968ea16c7
 
@@ -67,7 +67,7 @@ https://github.com/user-attachments/assets/d57a3657-15d8-4fc1-ace1-f65968ea16c7
 * [ASR Sprint 2](asr_sprint2)
 * [ASR Sprint 3](asr_sprint3)
 
-#### Pruebas de carga
+#### Pruebas de carga(TODO)
 
 [Evidencia pruebas de carga](pruebas_carga)
 
