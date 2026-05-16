@@ -14,7 +14,7 @@
 * [Flujo de trabajo](flujodetrabajo)
 * [Estrategia de versionamiento](estrategiaversionamiento)
 
-* Versión generada
+* Versión generada: **0.3.1 Sprint 3**
 
 <img alt="image" src="https://github.com/user-attachments/assets/e17644d2-53d3-4b8b-9f66-b8812bc9947f" />
 
