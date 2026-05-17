@@ -92,7 +92,9 @@ https://github.com/user-attachments/assets/d57a3657-15d8-4fc1-ace1-f65968ea16c7
 <img alt="image" src="https://github.com/user-attachments/assets/984e4c65-a667-44e6-94fd-0304cf0bb77f" />
 
 
-## Retrospectiva (TODO)
+## Retrospectiva
+
+[Retrospectiva Sprint 3](https://team13-final-project.atlassian.net/wiki/spaces/T/whiteboard/36012034?atlOrigin=eyJpIjoiZjIyYjVmODJkMDBiNDBhMjkyNjA1ZmE4NTkyOGZjYjciLCJwIjoiaiJ9)
 
 # Documentación del producto final(20 puntos) 
 
