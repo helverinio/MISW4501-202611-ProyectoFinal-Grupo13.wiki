@@ -34,9 +34,12 @@
 https://github.com/user-attachments/assets/f593431e-1003-4650-afd1-54675a6e642a
 
 
-##### Evidencia de pruebas e2e web-client(TODO)
+##### Evidencia de pruebas e2e web-client
 
-https://github.com/user-attachments/assets/d57a3657-15d8-4fc1-ace1-f65968ea16c7
+
+https://github.com/user-attachments/assets/10a5319c-b5d3-4e16-aa28-346e8a059945
+
+
 
 
 #### Evidencia pruebas Unitarias 
