@@ -99,7 +99,7 @@ https://github.com/user-attachments/assets/d57a3657-15d8-4fc1-ace1-f65968ea16c7
  ## Documentación técnica del producto (10 puntos) 
 
  ## Instructivo de usuario para el uso del producto (10 puntos) 
-    [Instructivo de usuario.pdf](https://github.com/user-attachments/files/27902248/Instructivo.de.usuario.pdf)
+[Instructivo de usuario.pdf](https://github.com/user-attachments/files/27902248/Instructivo.de.usuario.pdf)
 
 # Tablero del Proyecto 
 
