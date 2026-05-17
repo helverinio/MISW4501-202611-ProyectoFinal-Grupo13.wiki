@@ -71,7 +71,7 @@ https://github.com/user-attachments/assets/d57a3657-15d8-4fc1-ace1-f65968ea16c7
 
 [Evidencia pruebas de carga](pruebas_carga)
 
-# Evidencias de avance semanal (15 puntos) 
+# Evidencias de cierre de sprint 
 
 ## Burndown chart (5 puntos) 
 
