@@ -90,7 +90,7 @@ https://github.com/user-attachments/assets/10a5319c-b5d3-4e16-aa28-346e8a059945
 
 ## Release burndown chart
 
-<img width="1635" height="810" alt="image" src="https://github.com/user-attachments/assets/fbd63f68-715f-4fcb-9e91-75aad758cdae" />
+<img width="1635" height="810" alt="image" src="https://github.com/user-attachments/assets/55178185-0793-435d-81c8-a18cae413aea" />
 
 
 ## Code coverage chart
