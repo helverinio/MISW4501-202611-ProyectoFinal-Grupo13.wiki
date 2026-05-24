@@ -1,12 +1,12 @@
-### Sustentación del producto (70 puntos) 
+### Sustentación del producto
 
 [https://voicethread.com/myvoice/thread/33445561/190445072?minimalNav=true](https://voicethread.com/myvoice/thread/33445561/190445072?minimalNav=true)
 
-### Cierre del tablero del proyecto (10 puntos) 
+### Cierre del tablero del proyecto
 
 * [JIRA](https://team13-final-project.atlassian.net/jira/software/projects/TFP/boards/1/backlog)
 * [GITHUB](https://github.com/users/helverinio/projects/2)
 
-### Video con evidencias del proceso y el producto final desarrollado (20 puntos) 
+### Video con evidencias del proceso y el producto final desarrollado 
 
 [https://voicethread.com/myvoice/thread/33444152/190435091](https://voicethread.com/myvoice/thread/33444152/190435091)
